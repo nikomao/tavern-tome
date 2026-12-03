@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-02T01:27:13.041Z",
+  "updated": "2026-12-03T06:26:51.239Z",
   "total": 18,
   "items": [
+    {
+      "source": "新浪网",
+      "title": "#炉石传说黑暗帝国的统治# 12月2日战棋S15赛季首日英雄大数据+流派大数据 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15a0lmUGppT3AyUTRZODk5RmtrXzI5MDJGVk16YXBtUGprQVhYU25SU1gtZVdabGgxNVFiajNKNS1Kc2NsUlliTldtaEdwblZiMkJveExZQzJtVHB0Zmhad1l6OA?oc=5",
+      "ts": 1796219160000,
+      "kind": "discussion",
+      "tagZh": "社区热议",
+      "tagZhtw": "社群熱議",
+      "titleZh": "#炉石传说黑暗帝国的统治# 12月2日战棋S15赛季首日英雄大数据+流派大数据 - 新浪网",
+      "titleZhtw": "#爐石戰記黑暗帝国的统治# 12月2日戰棋S15赛季首日英雄大數據+流派大數據 - 新浪网"
+    },
     {
       "source": "Esports.gg",
       "title": "Hearthstone Battlegrounds Season 15 now live with new keywords, heroes, and Warped Empire rewards - Esports.gg",
@@ -21,8 +32,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等！ - 暴雪官方",
-      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等！ - 暴雪官方"
+      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等！- 暴雪官方",
+      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等！- 暴雪官方"
     },
     {
       "source": "新浪网",
@@ -34,6 +45,17 @@
       "tagZhtw": "官方更新檔",
       "titleZh": "#炉石传说黑暗帝国的统治# 37.2补丁商城内容 -新的巨型异画返场 -新的迎新合集 -酒馆战棋通行证，和新的狂野合集 - 新浪网",
       "titleZhtw": "#爐石戰記黑暗帝国的统治# 37.2更新檔商城内容 -新的巨型异画返场 -新的迎新合集 -英雄戰場通行证，和新的狂野合集 - 新浪网"
+    },
+    {
+      "source": "新浪网",
+      "title": "炉石-geyuan6 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NLVhvajBPRThwYmlJRTllT1RzNm8zaG85YWtrUkFuSVVWZk9FTlN3R0dRV0tXbjNNblhhUFh1ako1ZEpCMUV3VkROSzJmMlppeXhhVWF5ZWQ0bkJDRFlxMWFJMA?oc=5",
+      "ts": 1796145060000,
+      "kind": "discussion",
+      "tagZh": "社区热议",
+      "tagZhtw": "社群熱議",
+      "titleZh": "炉石-geyuan6 - 新浪网",
+      "titleZhtw": "炉石-geyuan6 - 新浪网"
     },
     {
       "source": "手机新浪网",
@@ -177,28 +199,6 @@
       "tagZhtw": "社群熱議",
       "titleZh": "如何对抗鱼人",
       "titleZhtw": "如何對抗魚人"
-    },
-    {
-      "source": "Reddit",
-      "title": "I switched on the last two rounds to elementals, it felt good",
-      "url": "https://www.reddit.com/r/BobsTavern/comments/1xxe8sv/i_switched_on_the_last_two_rounds_to_elementals/",
-      "ts": 1794797368000,
-      "kind": "discussion",
-      "tagZh": "社区热议",
-      "tagZhtw": "社群熱議",
-      "titleZh": "我把最后两轮换成了元素，感觉很棒。",
-      "titleZhtw": "我把最後两轮換成了元素，感觉很棒。"
-    },
-    {
-      "source": "Reddit",
-      "title": "Realized bronze timepiece is not just dragons and used it with the voljin flaming enforcer tech to break the lobby",
-      "url": "https://www.reddit.com/r/BobsTavern/comments/1xxclkq/realized_bronze_timepiece_is_not_just_dragons_and/",
-      "ts": 1794792498000,
-      "kind": "mechanic",
-      "tagZh": "机制冷知识",
-      "tagZhtw": "機制冷知識",
-      "titleZh": "意识到青铜时钟不仅仅是龙，并用它配合沃金的火焰执行者科技来突破本局全员。",
-      "titleZhtw": "意识到青铜时钟不仅仅是龙，并用它配合沃金的火焰执行者科技来突破本局全员。"
     }
   ]
 }
