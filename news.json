@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-08T01:26:49.580Z",
+  "updated": "2026-12-08T17:46:52.675Z",
   "total": 18,
   "items": [
+    {
+      "source": "新浪网",
+      "title": "#炉石传说黑暗帝国的统治# 战棋S15 Day2所有流派玩法详解 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKWTJESVkxOEZ1SGZXV3FEanBxM01CeUtDMEJBcldaY1NIemM5NE1TN2Y0UmhPYlEzR09pMHo2ODB4Rl9EM1dXcXN6SzFtbE5xME5JeFZLOHZqNWZNQUszVm5IWQ?oc=5",
+      "ts": 1796286000000,
+      "kind": "discussion",
+      "tagZh": "社区热议",
+      "tagZhtw": "社群熱議",
+      "titleZh": "#炉石传说黑暗帝国的统治# 战棋S15第2天所有流派玩法详解 - 新浪网",
+      "titleZhtw": "#爐石戰記黑暗帝国的统治# 戰棋S15第2天所有流派玩法详解 - 新浪网"
+    },
     {
       "source": "新浪网",
       "title": "#炉石传说黑暗帝国的统治# 12月2日战棋S15赛季首日英雄大数据+流派大数据 - 新浪网",
@@ -32,8 +43,8 @@
       "kind": "discussion",
       "tagZh": "社区热议",
       "tagZhtw": "社群熱議",
-      "titleZh": "《炉石传说：酒馆战旗》第 15 赛季现已上线，推出全新关键词、英雄和扭曲帝国奖励 - Esports.gg",
-      "titleZhtw": "《爐石戰記：旅店戰旗》第 15 赛季現已上線，推出全新關键词、英雄和扭曲帝国奖励 - Esports.gg"
+      "titleZh": "《炉石传说：酒馆战棋》第 15 赛季现已上线，推出全新关键词、英雄和扭曲帝国奖励 - Esports.gg",
+      "titleZhtw": "《爐石戰記：英雄戰場》第 15 赛季現已上線，推出全新關键词、英雄和扭曲帝国奖励 - Esports.gg"
     },
     {
       "source": "Blizzard Entertainment",
@@ -43,8 +54,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等！- 暴雪官方",
-      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等！- 暴雪官方"
+      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等！ - 暴雪官方",
+      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等！ - 暴雪官方"
     },
     {
       "source": "新浪网",
@@ -188,17 +199,6 @@
       "tagZhtw": "社群熱議",
       "titleZh": "时空扭曲百夫长海盗 - 每回合6次金手指",
       "titleZhtw": "时空扭曲百夫长海盜 - 每回合6次金手指"
-    },
-    {
-      "source": "Reddit",
-      "title": "One of my favourite cards in midgame quill lobbies",
-      "url": "https://www.reddit.com/r/BobsTavern/comments/1xxydji/one_of_my_favourite_cards_in_midgame_quill_lobbies/",
-      "ts": 1794856691000,
-      "kind": "discussion",
-      "tagZh": "社区热议",
-      "tagZhtw": "社群熱議",
-      "titleZh": "我在中盘羽毛笔对局中最喜欢的卡牌之一",
-      "titleZhtw": "我在中盘羽毛笔對局中最喜欢的卡牌之一"
     }
   ]
 }
