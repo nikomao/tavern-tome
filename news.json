@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:20:45.526Z",
+  "updated": "2026-12-09T20:06:29.567Z",
   "total": 18,
   "items": [
     {
@@ -43,19 +43,8 @@
       "kind": "discussion",
       "tagZh": "社区热议",
       "tagZhtw": "社群熱議",
-      "titleZh": "《炉石传说：酒馆战棋》第 15 赛季现已上线，推出全新关键词、英雄和扭曲帝国奖励 - Esports.gg",
-      "titleZhtw": "《爐石戰記：英雄戰場》第 15 赛季現已上線，推出全新關键词、英雄和扭曲帝国奖励 - Esports.gg"
-    },
-    {
-      "source": "Blizzard Entertainment",
-      "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! - Blizzard Entertainment",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGM5ZFl6X2tVemRVX2NhRUtra2JfYlZxTVZOR19FRTgwTnpfYi12NG9lWGRVYzhGZVh0aFNienJ3NnNlUTRJTVJ0eVI5d09uZ3VpQndJQnluVlljMDVsTDRYTHRLS19PQVlkZ0pIRzBTVjRERnh4Y3RYeHM2ekZnVVNoTDZneERZUC1CQXY3blZIWVRtX3Z5eFczTzQ3YlNXQXRreVBrTXJWM2lrNHFMRURDMnJGTzU4?oc=5",
-      "ts": 1796151090000,
-      "kind": "patch",
-      "tagZh": "官方补丁",
-      "tagZhtw": "官方更新檔",
-      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等！ - 暴雪官方",
-      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等！ - 暴雪官方"
+      "titleZh": "《炉石传说：酒馆战旗》第 15 赛季现已上线，推出全新关键词、英雄和扭曲帝国奖励 - Esports.gg",
+      "titleZhtw": "《爐石戰記：旅店戰旗》第 15 赛季現已上線，推出全新關键词、英雄和扭曲帝国奖励 - Esports.gg"
     },
     {
       "source": "新浪网",
@@ -78,6 +67,17 @@
       "tagZhtw": "社群熱議",
       "titleZh": "炉石-geyuan6 - 新浪网",
       "titleZhtw": "炉石-geyuan6 - 新浪网"
+    },
+    {
+      "source": "Blizzard Entertainment",
+      "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! - Blizzard Entertainment",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGM5ZFl6X2tVemRVX2NhRUtra2JfYlZxTVZOR19FRTgwTnpfYi12NG9lWGRVYzhGZVh0aFNienJ3NnNlUTRJTVJ0eVI5d09uZ3VpQndJQnluVlljMDVsTDRYTHRLS19PQVlkZ0pIRzBTVjRERnh4Y3RYeHM2ekZnVVNoTDZneERZUC1CQXY3blZIWVRtX3Z5eFczTzQ3YlNXQXRreVBrTXJWM2lrNHFMRURDMnJGTzU4?oc=5",
+      "ts": 1796112000000,
+      "kind": "patch",
+      "tagZh": "官方补丁",
+      "tagZhtw": "官方更新檔",
+      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等更多内容！- 暴雪官方",
+      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等更多内容！- 暴雪官方"
     },
     {
       "source": "手机新浪网",
@@ -164,8 +164,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "抢先预览补丁 37.2：竞技场第 15 赛季、2v2 酒馆吵架等 - 暴雪官方",
-      "titleZhtw": "抢先預覽更新檔 37.2：竞技场第 15 赛季、2v2 旅店吵架等 - 暴雪官方"
+      "titleZh": "抢先预览补丁 37.2：竞技场第 15 赛季、2v2 酒馆乱斗等 - 暴雪官方",
+      "titleZhtw": "抢先預覽更新檔 37.2：竞技场第 15 赛季、2v2 旅店乱斗等 - 暴雪官方"
     },
     {
       "source": "Reddit",
