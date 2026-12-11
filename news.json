@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-10T13:23:29.245Z",
+  "updated": "2026-12-11T08:57:11.691Z",
   "total": 18,
   "items": [
+    {
+      "source": "Blizzard Entertainment",
+      "title": "37.2.2 Patch Notes - Blizzard Entertainment",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rOGlXTTlvdXdySm9oN3RPUWpWenYzXzQ5dFlYc2M5YkJZcExtT0RtN1dBc1RBMnAzVDVWbGx1ZGhFdEQ4TEhxWG0yQ2diMG93S243ZllXcGM1VU5s?oc=5",
+      "ts": 1796924787000,
+      "kind": "patch",
+      "tagZh": "官方补丁",
+      "tagZhtw": "官方更新檔",
+      "titleZh": "37.2.2版本更新公告 - 网易暴雪",
+      "titleZhtw": "37.2.2版本更新說明 - 网易暴雪"
+    },
     {
       "source": "新浪网",
       "title": "#炉石传说黑暗帝国的统治# 战棋S15 Day2所有流派玩法详解 - 新浪网",
@@ -109,8 +120,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战棋模式版本更新公告、活动和更新，将于12月1日上线 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰棋模式版本更新說明、活動和更新，将于12月1日上線 - Massively Overpowered"
+      "titleZh": "《炉石传说》发布下一赛季的战棋版本更新公告、活动和更新，将于12月1日上线 - Massively Overpowered",
+      "titleZhtw": "《爐石戰記》發布下一赛季的戰棋版本更新說明、活動和更新，将于12月1日上線 - Massively Overpowered"
     },
     {
       "source": "手机新浪网",
@@ -164,8 +175,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "抢先预览补丁 37.2：竞技场第 15 赛季、2v2 酒馆乱斗等 - 暴雪官方",
-      "titleZhtw": "抢先預覽更新檔 37.2：竞技场第 15 赛季、2v2 旅店乱斗等 - 暴雪官方"
+      "titleZh": "抢先预览补丁 37.2：竞技场第 15 赛季、2v2 酒馆吵架等 - 暴雪官方",
+      "titleZhtw": "抢先預覽更新檔 37.2：竞技场第 15 赛季、2v2 旅店吵架等 - 暴雪官方"
     },
     {
       "source": "Reddit",
@@ -188,17 +199,6 @@
       "tagZhtw": "天梯平衡",
       "titleZh": "求削弱",
       "titleZhtw": "求削弱"
-    },
-    {
-      "source": "Reddit",
-      "title": "Timewarp Centurion Pirates - 6 Golden Touches per turn",
-      "url": "https://www.reddit.com/r/BobsTavern/comments/1xyayxo/timewarp_centurion_pirates_6_golden_touches_per/",
-      "ts": 1794889360000,
-      "kind": "discussion",
-      "tagZh": "社区热议",
-      "tagZhtw": "社群熱議",
-      "titleZh": "时空扭曲百夫长海盗 - 每回合6次金手指",
-      "titleZhtw": "时空扭曲百夫长海盜 - 每回合6次金手指"
     }
   ]
 }
