@@ -2,1339 +2,959 @@
 const STATS = {
   "source": "Firestone / ZeroToHeroes",
   "url": "https://static.zerotoheroes.com/api/bgs/",
-  "fetchedAt": "2026-11-14",
+  "fetchedAt": "2026-12-07",
   "bracket": "全部 MMR",
   "region": "ALL",
-  "sample": 588509,
+  "sample": 481754,
   "heroes": [
     {
-      "name": "风暴之王托里姆",
+      "name": "德雷阿佳丝",
       "tier": "T0",
-      "winrate": 0.2474,
-      "top4": 0.6656,
-      "avg": 3.56,
-      "pickrate": 52.62
+      "winrate": 0.2653,
+      "top4": 0.7505,
+      "avg": 3.18,
+      "pickrate": 42.93
     },
     {
-      "name": "帕奇维克",
+      "name": "克苏恩",
       "tier": "T0",
-      "winrate": 0.1574,
-      "top4": 0.677,
-      "avg": 3.64,
-      "pickrate": 34.12
-    },
-    {
-      "name": "加拉克苏斯大王",
-      "tier": "T0",
-      "winrate": 0.1757,
-      "top4": 0.654,
-      "avg": 3.7,
-      "pickrate": 43.35
-    },
-    {
-      "name": "扣子",
-      "tier": "T0",
-      "winrate": 0.2079,
-      "top4": 0.6444,
-      "avg": 3.7,
-      "pickrate": 53.29
-    },
-    {
-      "name": "伊利丹·怒风",
-      "tier": "T0",
-      "winrate": 0.1739,
-      "top4": 0.653,
-      "avg": 3.7,
-      "pickrate": 34.22
+      "winrate": 0.1689,
+      "top4": 0.7008,
+      "avg": 3.52,
+      "pickrate": 23.52
     },
     {
       "name": "凯瑞尔·罗姆",
       "tier": "T0",
-      "winrate": 0.1494,
-      "top4": 0.6497,
+      "winrate": 0.1581,
+      "top4": 0.6701,
+      "avg": 3.62,
+      "pickrate": 27.27
+    },
+    {
+      "name": "风暴之王托里姆",
+      "tier": "T0",
+      "winrate": 0.222,
+      "top4": 0.6557,
+      "avg": 3.64,
+      "pickrate": 48.68
+    },
+    {
+      "name": "帕奇维克",
+      "tier": "T0",
+      "winrate": 0.151,
+      "top4": 0.6444,
       "avg": 3.72,
-      "pickrate": 25.17
+      "pickrate": 32.18
     },
     {
-      "name": "奥拉基尔",
+      "name": "穆克拉",
       "tier": "T0",
-      "winrate": 0.1774,
-      "top4": 0.6463,
+      "winrate": 0.1355,
+      "top4": 0.6507,
       "avg": 3.74,
-      "pickrate": 29.37
+      "pickrate": 17.66
     },
     {
-      "name": "特莱斯塔斯，寄生之魂",
+      "name": "梦魇之王萨维斯",
       "tier": "T0",
-      "winrate": 0.184,
-      "top4": 0.6481,
+      "winrate": 0.2113,
+      "top4": 0.6301,
       "avg": 3.75,
-      "pickrate": 52.59
-    },
-    {
-      "name": "伊瑟拉",
-      "tier": "T0",
-      "winrate": 0.1675,
-      "top4": 0.6318,
-      "avg": 3.76,
-      "pickrate": 21.54
-    },
-    {
-      "name": "德雷阿佳丝",
-      "tier": "T0",
-      "winrate": 0.1293,
-      "top4": 0.6635,
-      "avg": 3.77,
-      "pickrate": 36.24
-    },
-    {
-      "name": "死亡之翼",
-      "tier": "T0",
-      "winrate": 0.1454,
-      "top4": 0.6533,
-      "avg": 3.77,
-      "pickrate": 12.46
-    },
-    {
-      "name": "阿莱克丝塔萨",
-      "tier": "T0",
-      "winrate": 0.2069,
-      "top4": 0.6293,
-      "avg": 3.78,
-      "pickrate": 26.2
-    },
-    {
-      "name": "挂机的阿凯",
-      "tier": "T1",
-      "winrate": 0.1743,
-      "top4": 0.6321,
-      "avg": 3.79,
-      "pickrate": 48.79
-    },
-    {
-      "name": "沃金",
-      "tier": "T1",
-      "winrate": 0.1507,
-      "top4": 0.6273,
-      "avg": 3.81,
-      "pickrate": 16.56
+      "pickrate": 49.4
     },
     {
       "name": "舞者达瑞尔",
-      "tier": "T1",
-      "winrate": 0.1353,
-      "top4": 0.6384,
-      "avg": 3.83,
-      "pickrate": 21.12
+      "tier": "T0",
+      "winrate": 0.1372,
+      "top4": 0.649,
+      "avg": 3.76,
+      "pickrate": 19.59
     },
     {
-      "name": "经理马林",
-      "tier": "T1",
-      "winrate": 0.1908,
-      "top4": 0.6221,
-      "avg": 3.83,
-      "pickrate": 53.49
+      "name": "挂机的阿凯",
+      "tier": "T0",
+      "winrate": 0.1614,
+      "top4": 0.6399,
+      "avg": 3.78,
+      "pickrate": 45.6
     },
     {
-      "name": "塔隆·血魔",
-      "tier": "T1",
-      "winrate": 0.1693,
-      "top4": 0.6298,
-      "avg": 3.84,
-      "pickrate": 38.71
+      "name": "米罗克",
+      "tier": "T0",
+      "winrate": 0.208,
+      "top4": 0.6256,
+      "avg": 3.78,
+      "pickrate": 46.57
+    },
+    {
+      "name": "因葛，钢铁颂歌",
+      "tier": "T0",
+      "winrate": 0.1491,
+      "top4": 0.6322,
+      "avg": 3.79,
+      "pickrate": 17.88
+    },
+    {
+      "name": "伊利丹·怒风",
+      "tier": "T0",
+      "winrate": 0.1675,
+      "top4": 0.617,
+      "avg": 3.8,
+      "pickrate": 28.15
     },
     {
       "name": "尤格-萨隆",
       "tier": "T1",
-      "winrate": 0.1693,
-      "top4": 0.6159,
-      "avg": 3.84,
-      "pickrate": 29.26
+      "winrate": 0.183,
+      "top4": 0.6209,
+      "avg": 3.81,
+      "pickrate": 27.78
     },
     {
-      "name": "梦魇之王萨维斯",
+      "name": "特莱斯塔斯，寄生之魂",
       "tier": "T1",
-      "winrate": 0.1987,
-      "top4": 0.6148,
-      "avg": 3.85,
-      "pickrate": 52.93
+      "winrate": 0.192,
+      "top4": 0.6235,
+      "avg": 3.81,
+      "pickrate": 50.44
     },
     {
-      "name": "德雷克塔尔",
+      "name": "奥拉基尔",
       "tier": "T1",
-      "winrate": 0.1857,
-      "top4": 0.6178,
-      "avg": 3.85,
-      "pickrate": 29.47
-    },
-    {
-      "name": "堕落的乔治",
-      "tier": "T1",
-      "winrate": 0.1693,
-      "top4": 0.6149,
-      "avg": 3.85,
-      "pickrate": 24.57
-    },
-    {
-      "name": "钟表先生克劳沃斯",
-      "tier": "T1",
-      "winrate": 0.1814,
-      "top4": 0.6093,
-      "avg": 3.85,
-      "pickrate": 37.33
-    },
-    {
-      "name": "穆克拉",
-      "tier": "T1",
-      "winrate": 0.1428,
-      "top4": 0.6273,
-      "avg": 3.85,
-      "pickrate": 13.1
-    },
-    {
-      "name": "典狱长",
-      "tier": "T1",
-      "winrate": 0.1454,
-      "top4": 0.6354,
-      "avg": 3.86,
-      "pickrate": 23.77
-    },
-    {
-      "name": "伟大的阿卡扎曼扎拉克",
-      "tier": "T1",
-      "winrate": 0.1593,
+      "winrate": 0.1744,
       "top4": 0.62,
-      "avg": 3.86,
-      "pickrate": 23.64
+      "avg": 3.82,
+      "pickrate": 25.56
     },
     {
-      "name": "亡语者布莱克松",
+      "name": "瓦托格尔女王",
       "tier": "T1",
-      "winrate": 0.1501,
-      "top4": 0.6261,
-      "avg": 3.86,
-      "pickrate": 27.05
+      "winrate": 0.1357,
+      "top4": 0.6276,
+      "avg": 3.83,
+      "pickrate": 12.69
     },
     {
-      "name": "海盗帕奇斯",
+      "name": "米尔菲丝·法力风暴",
       "tier": "T1",
-      "winrate": 0.1552,
-      "top4": 0.6302,
-      "avg": 3.86,
-      "pickrate": 24.83
+      "winrate": 0.1493,
+      "top4": 0.641,
+      "avg": 3.83,
+      "pickrate": 19.36
     },
     {
-      "name": "范达尔·雷矛",
+      "name": "大头目梵妮莎",
       "tier": "T1",
-      "winrate": 0.1875,
-      "top4": 0.612,
-      "avg": 3.88,
-      "pickrate": 28.39
+      "winrate": 0.1549,
+      "top4": 0.6248,
+      "avg": 3.84,
+      "pickrate": 44.42
     },
     {
-      "name": "伊妮·积雷",
+      "name": "希拉斯·暗月",
       "tier": "T1",
-      "winrate": 0.1753,
-      "top4": 0.6152,
-      "avg": 3.88,
-      "pickrate": 20.76
-    },
-    {
-      "name": "巫妖王",
-      "tier": "T1",
-      "winrate": 0.1529,
-      "top4": 0.6179,
-      "avg": 3.89,
-      "pickrate": 36.22
-    },
-    {
-      "name": "希尔瓦娜斯·风行者",
-      "tier": "T1",
-      "winrate": 0.1878,
-      "top4": 0.6035,
-      "avg": 3.9,
-      "pickrate": 37.07
-    },
-    {
-      "name": "因葛，钢铁颂歌",
-      "tier": "T1",
-      "winrate": 0.1434,
-      "top4": 0.601,
-      "avg": 3.9,
-      "pickrate": 17.5
-    },
-    {
-      "name": "洛，在世传奇",
-      "tier": "T1",
-      "winrate": 0.1557,
-      "top4": 0.6085,
-      "avg": 3.91,
-      "pickrate": 30.24
+      "winrate": 0.1651,
+      "top4": 0.6197,
+      "avg": 3.84,
+      "pickrate": 23.49
     },
     {
       "name": "吞噬者穆坦努斯",
       "tier": "T1",
-      "winrate": 0.1315,
-      "top4": 0.6119,
-      "avg": 3.93,
-      "pickrate": 25.07
+      "winrate": 0.1515,
+      "top4": 0.6211,
+      "avg": 3.85,
+      "pickrate": 24.3
+    },
+    {
+      "name": "伊特努丝",
+      "tier": "T1",
+      "winrate": 0.2017,
+      "top4": 0.615,
+      "avg": 3.85,
+      "pickrate": 55.74
+    },
+    {
+      "name": "基希克斯",
+      "tier": "T1",
+      "winrate": 0.1823,
+      "top4": 0.6179,
+      "avg": 3.85,
+      "pickrate": 24.8
+    },
+    {
+      "name": "沃金",
+      "tier": "T1",
+      "winrate": 0.147,
+      "top4": 0.6299,
+      "avg": 3.86,
+      "pickrate": 15.04
+    },
+    {
+      "name": "无限巨龙姆诺兹多",
+      "tier": "T1",
+      "winrate": 0.1977,
+      "top4": 0.6157,
+      "avg": 3.87,
+      "pickrate": 44.98
+    },
+    {
+      "name": "希尔瓦娜斯·风行者",
+      "tier": "T1",
+      "winrate": 0.1957,
+      "top4": 0.6033,
+      "avg": 3.87,
+      "pickrate": 38.09
+    },
+    {
+      "name": "洛，在世传奇",
+      "tier": "T1",
+      "winrate": 0.1751,
+      "top4": 0.6101,
+      "avg": 3.88,
+      "pickrate": 28.33
+    },
+    {
+      "name": "经理马林",
+      "tier": "T1",
+      "winrate": 0.1867,
+      "top4": 0.6085,
+      "avg": 3.89,
+      "pickrate": 48.67
+    },
+    {
+      "name": "拉卡尼休",
+      "tier": "T1",
+      "winrate": 0.1556,
+      "top4": 0.6165,
+      "avg": 3.89,
+      "pickrate": 17.99
     },
     {
       "name": "馆长",
       "tier": "T1",
-      "winrate": 0.1417,
-      "top4": 0.6084,
-      "avg": 3.93,
-      "pickrate": 21.01
+      "winrate": 0.136,
+      "top4": 0.613,
+      "avg": 3.9,
+      "pickrate": 21.04
     },
     {
-      "name": "瓦托格尔女王",
-      "tier": "T2",
-      "winrate": 0.1219,
-      "top4": 0.6048,
-      "avg": 3.94,
-      "pickrate": 14.05
+      "name": "扣子",
+      "tier": "T1",
+      "winrate": 0.1989,
+      "top4": 0.599,
+      "avg": 3.9,
+      "pickrate": 47.7
     },
     {
       "name": "提克特斯",
-      "tier": "T2",
-      "winrate": 0.1587,
-      "top4": 0.5977,
-      "avg": 3.95,
-      "pickrate": 30
-    },
-    {
-      "name": "布鲁坎",
-      "tier": "T2",
-      "winrate": 0.1476,
-      "top4": 0.5992,
-      "avg": 3.95,
-      "pickrate": 13.01
-    },
-    {
-      "name": "无限巨龙姆诺兹多",
-      "tier": "T2",
-      "winrate": 0.1699,
-      "top4": 0.6054,
-      "avg": 3.95,
-      "pickrate": 40.7
-    },
-    {
-      "name": "萨鲁法尔大王",
-      "tier": "T2",
-      "winrate": 0.1283,
+      "tier": "T1",
+      "winrate": 0.1793,
       "top4": 0.6012,
-      "avg": 3.96,
-      "pickrate": 14.96
+      "avg": 3.9,
+      "pickrate": 27.13
     },
     {
-      "name": "比格沃斯先生",
-      "tier": "T2",
-      "winrate": 0.1708,
-      "top4": 0.5923,
-      "avg": 3.96,
-      "pickrate": 18.43
-    },
-    {
-      "name": "强化机器人",
-      "tier": "T2",
-      "winrate": 0.15,
-      "top4": 0.6004,
-      "avg": 3.97,
-      "pickrate": 24.68
-    },
-    {
-      "name": "摩洛克·福尔摩斯",
-      "tier": "T2",
-      "winrate": 0.1749,
-      "top4": 0.593,
-      "avg": 3.97,
-      "pickrate": 20.39
-    },
-    {
-      "name": "洛卡拉",
-      "tier": "T2",
-      "winrate": 0.1269,
-      "top4": 0.6074,
-      "avg": 3.97,
-      "pickrate": 9.68
-    },
-    {
-      "name": "斯尼德",
-      "tier": "T2",
-      "winrate": 0.1379,
-      "top4": 0.5987,
-      "avg": 3.97,
-      "pickrate": 13.66
-    },
-    {
-      "name": "恩佐斯",
-      "tier": "T2",
-      "winrate": 0.1325,
-      "top4": 0.6,
-      "avg": 3.98,
-      "pickrate": 21.92
-    },
-    {
-      "name": "亚煞极",
-      "tier": "T2",
-      "winrate": 0.137,
-      "top4": 0.5949,
-      "avg": 3.99,
-      "pickrate": 15.74
-    },
-    {
-      "name": "米罗克",
-      "tier": "T2",
-      "winrate": 0.1783,
-      "top4": 0.5864,
-      "avg": 3.99,
-      "pickrate": 42.64
-    },
-    {
-      "name": "拉卡尼休",
-      "tier": "T2",
-      "winrate": 0.1382,
-      "top4": 0.6001,
-      "avg": 4,
-      "pickrate": 18.04
-    },
-    {
-      "name": "雷诺·杰克逊",
-      "tier": "T2",
-      "winrate": 0.1866,
-      "top4": 0.5819,
-      "avg": 4,
-      "pickrate": 42.39
-    },
-    {
-      "name": "塔维什·雷矛",
-      "tier": "T2",
-      "winrate": 0.1429,
-      "top4": 0.588,
-      "avg": 4.01,
-      "pickrate": 20.64
-    },
-    {
-      "name": "大主教奥萨尔",
-      "tier": "T2",
-      "winrate": 0.1434,
-      "top4": 0.5925,
-      "avg": 4.01,
-      "pickrate": 12.66
-    },
-    {
-      "name": "齐恩瓦拉",
-      "tier": "T2",
-      "winrate": 0.1516,
-      "top4": 0.5914,
-      "avg": 4.01,
-      "pickrate": 27.31
-    },
-    {
-      "name": "沙德沃克",
-      "tier": "T2",
-      "winrate": 0.1555,
-      "top4": 0.5927,
-      "avg": 4.02,
-      "pickrate": 25.92
-    },
-    {
-      "name": "泰瑟兰·血望者",
-      "tier": "T2",
-      "winrate": 0.1415,
-      "top4": 0.5889,
-      "avg": 4.02,
-      "pickrate": 12.93
-    },
-    {
-      "name": "凯尔萨斯·逐日者",
-      "tier": "T2",
-      "winrate": 0.1392,
-      "top4": 0.589,
-      "avg": 4.02,
-      "pickrate": 16.03
+      "name": "尤朵拉船长",
+      "tier": "T1",
+      "winrate": 0.1617,
+      "top4": 0.6165,
+      "avg": 3.91,
+      "pickrate": 27.66
     },
     {
       "name": "钩牙船长",
-      "tier": "T2",
-      "winrate": 0.1508,
-      "top4": 0.5828,
-      "avg": 4.03,
-      "pickrate": 16.51
+      "tier": "T1",
+      "winrate": 0.1672,
+      "top4": 0.6091,
+      "avg": 3.91,
+      "pickrate": 16.91
     },
     {
-      "name": "荷利戴医生",
-      "tier": "T2",
-      "winrate": 0.143,
-      "top4": 0.5806,
-      "avg": 4.03,
-      "pickrate": 16.7
+      "name": "萨鲁法尔大王",
+      "tier": "T1",
+      "winrate": 0.1224,
+      "top4": 0.6117,
+      "avg": 3.91,
+      "pickrate": 12.6
     },
     {
-      "name": "希拉斯·暗月",
+      "name": "伊瑟拉",
+      "tier": "T1",
+      "winrate": 0.16,
+      "top4": 0.5984,
+      "avg": 3.91,
+      "pickrate": 29.42
+    },
+    {
+      "name": "永恒者托奇",
       "tier": "T2",
-      "winrate": 0.1512,
-      "top4": 0.583,
-      "avg": 4.03,
-      "pickrate": 21.16
+      "winrate": 0.1641,
+      "top4": 0.6132,
+      "avg": 3.92,
+      "pickrate": 21.6
+    },
+    {
+      "name": "斯卡布斯·刀油",
+      "tier": "T2",
+      "winrate": 0.1632,
+      "top4": 0.5979,
+      "avg": 3.93,
+      "pickrate": 21.12
+    },
+    {
+      "name": "死亡之翼",
+      "tier": "T2",
+      "winrate": 0.1233,
+      "top4": 0.6103,
+      "avg": 3.93,
+      "pickrate": 11.05
     },
     {
       "name": "芬利·莫格顿爵士",
       "tier": "T2",
-      "winrate": 0.1624,
-      "top4": 0.5858,
-      "avg": 4.03,
-      "pickrate": 37.81
+      "winrate": 0.1762,
+      "top4": 0.5983,
+      "avg": 3.93,
+      "pickrate": 36.52
     },
     {
-      "name": "天空上尉库拉格",
+      "name": "强化机器人",
       "tier": "T2",
-      "winrate": 0.1603,
-      "top4": 0.5811,
-      "avg": 4.04,
-      "pickrate": 18.18
+      "winrate": 0.1441,
+      "top4": 0.6086,
+      "avg": 3.93,
+      "pickrate": 21.42
     },
     {
-      "name": "迦拉克隆",
+      "name": "瓦尔登·晨拥",
       "tier": "T2",
-      "winrate": 0.1555,
-      "top4": 0.5823,
-      "avg": 4.04,
-      "pickrate": 33.35
+      "winrate": 0.1708,
+      "top4": 0.5965,
+      "avg": 3.93,
+      "pickrate": 17.29
+    },
+    {
+      "name": "泰瑟兰·血望者",
+      "tier": "T2",
+      "winrate": 0.1465,
+      "top4": 0.6022,
+      "avg": 3.94,
+      "pickrate": 11.98
     },
     {
       "name": "鼠王",
       "tier": "T2",
-      "winrate": 0.1403,
-      "top4": 0.5858,
-      "avg": 4.04,
-      "pickrate": 18.4
-    },
-    {
-      "name": "米尔豪斯·法力风暴",
-      "tier": "T2",
-      "winrate": 0.1117,
-      "top4": 0.5865,
-      "avg": 4.04,
-      "pickrate": 10.67
-    },
-    {
-      "name": "尤朵拉船长",
-      "tier": "T2",
-      "winrate": 0.1598,
-      "top4": 0.5774,
-      "avg": 4.05,
-      "pickrate": 29.61
-    },
-    {
-      "name": "克苏恩",
-      "tier": "T2",
-      "winrate": 0.1176,
-      "top4": 0.5893,
-      "avg": 4.05,
-      "pickrate": 10.4
-    },
-    {
-      "name": "狂风之翼",
-      "tier": "T2",
-      "winrate": 0.1623,
-      "top4": 0.5831,
-      "avg": 4.05,
-      "pickrate": 20.68
-    },
-    {
-      "name": "摇滚教父沃恩",
-      "tier": "T2",
-      "winrate": 0.1583,
-      "top4": 0.5738,
-      "avg": 4.06,
-      "pickrate": 21.47
+      "winrate": 0.1535,
+      "top4": 0.5991,
+      "avg": 3.94,
+      "pickrate": 15.47
     },
     {
       "name": "阮大师",
       "tier": "T2",
-      "winrate": 0.1658,
-      "top4": 0.5744,
-      "avg": 4.06,
-      "pickrate": 39.89
+      "winrate": 0.181,
+      "top4": 0.5994,
+      "avg": 3.94,
+      "pickrate": 39.86
     },
     {
-      "name": "巫妖巴兹亚尔",
+      "name": "迦拉克隆",
       "tier": "T2",
-      "winrate": 0.1235,
-      "top4": 0.5833,
-      "avg": 4.06,
-      "pickrate": 18.31
+      "winrate": 0.1561,
+      "top4": 0.6074,
+      "avg": 3.94,
+      "pickrate": 31.38
     },
     {
-      "name": "了不起的杰弗里斯",
-      "tier": "T3",
-      "winrate": 0.1603,
-      "top4": 0.5713,
-      "avg": 4.06,
-      "pickrate": 27.42
+      "name": "伟大的阿卡扎曼扎拉克",
+      "tier": "T2",
+      "winrate": 0.156,
+      "top4": 0.6025,
+      "avg": 3.95,
+      "pickrate": 19.13
     },
     {
-      "name": "霍格船长",
-      "tier": "T3",
-      "winrate": 0.1648,
-      "top4": 0.5755,
-      "avg": 4.06,
-      "pickrate": 22.38
+      "name": "沙德沃克",
+      "tier": "T2",
+      "winrate": 0.1791,
+      "top4": 0.6016,
+      "avg": 3.95,
+      "pickrate": 26.07
     },
     {
-      "name": "伊莉斯·逐星",
-      "tier": "T3",
-      "winrate": 0.1501,
-      "top4": 0.5762,
-      "avg": 4.07,
-      "pickrate": 15.33
-    },
-    {
-      "name": "蛇眼",
-      "tier": "T3",
-      "winrate": 0.1631,
-      "top4": 0.5765,
-      "avg": 4.07,
-      "pickrate": 32.42
-    },
-    {
-      "name": "斯卡布斯·刀油",
-      "tier": "T3",
-      "winrate": 0.1527,
-      "top4": 0.5688,
-      "avg": 4.07,
-      "pickrate": 21.3
-    },
-    {
-      "name": "米尔菲丝·法力风暴",
-      "tier": "T3",
-      "winrate": 0.1861,
-      "top4": 0.5643,
-      "avg": 4.07,
-      "pickrate": 21.88
+      "name": "堕落的乔治",
+      "tier": "T2",
+      "winrate": 0.1628,
+      "top4": 0.5996,
+      "avg": 3.95,
+      "pickrate": 20.48
     },
     {
       "name": "诺兹多姆",
-      "tier": "T3",
-      "winrate": 0.1531,
-      "top4": 0.5753,
-      "avg": 4.08,
-      "pickrate": 16.76
-    },
-    {
-      "name": "预言者努波顿",
-      "tier": "T3",
+      "tier": "T2",
       "winrate": 0.1617,
-      "top4": 0.565,
-      "avg": 4.09,
-      "pickrate": 17.33
+      "top4": 0.5968,
+      "avg": 3.95,
+      "pickrate": 12.52
     },
     {
-      "name": "林地守护者欧穆",
-      "tier": "T3",
-      "winrate": 0.1685,
-      "top4": 0.5661,
-      "avg": 4.1,
-      "pickrate": 23.09
-    },
-    {
-      "name": "玛维·影歌",
-      "tier": "T3",
-      "winrate": 0.1504,
-      "top4": 0.5725,
-      "avg": 4.1,
-      "pickrate": 11.74
-    },
-    {
-      "name": "至尊盗王拉法姆",
-      "tier": "T3",
-      "winrate": 0.1471,
-      "top4": 0.5713,
-      "avg": 4.1,
-      "pickrate": 16.04
-    },
-    {
-      "name": "时光扭曲者克罗米",
-      "tier": "T3",
-      "winrate": 0.1497,
-      "top4": 0.5746,
-      "avg": 4.1,
-      "pickrate": 17.71
-    },
-    {
-      "name": "瓦尔登·晨拥",
-      "tier": "T3",
-      "winrate": 0.1503,
-      "top4": 0.5621,
-      "avg": 4.11,
-      "pickrate": 17.88
-    },
-    {
-      "name": "巴罗夫领主",
-      "tier": "T3",
-      "winrate": 0.1581,
-      "top4": 0.5725,
-      "avg": 4.12,
-      "pickrate": 18.8
-    },
-    {
-      "name": "恐龙大师布莱恩",
-      "tier": "T3",
-      "winrate": 0.1375,
-      "top4": 0.5698,
-      "avg": 4.12,
-      "pickrate": 30.94
-    },
-    {
-      "name": "泽瑞拉",
-      "tier": "T3",
-      "winrate": 0.1437,
-      "top4": 0.5624,
-      "avg": 4.13,
-      "pickrate": 15.39
-    },
-    {
-      "name": "塔姆辛·罗姆",
-      "tier": "T3",
-      "winrate": 0.125,
-      "top4": 0.5616,
-      "avg": 4.13,
-      "pickrate": 9.48
+      "name": "塔维什·雷矛",
+      "tier": "T2",
+      "winrate": 0.1414,
+      "top4": 0.6029,
+      "avg": 3.95,
+      "pickrate": 19.2
     },
     {
       "name": "詹迪斯·巴罗夫",
-      "tier": "T3",
-      "winrate": 0.1266,
-      "top4": 0.5681,
-      "avg": 4.13,
-      "pickrate": 15.45
+      "tier": "T2",
+      "winrate": 0.1526,
+      "top4": 0.6011,
+      "avg": 3.95,
+      "pickrate": 15.25
     },
     {
-      "name": "费林大使",
-      "tier": "T3",
-      "winrate": 0.1651,
-      "top4": 0.5573,
-      "avg": 4.15,
-      "pickrate": 36.66
+      "name": "巫妖王",
+      "tier": "T2",
+      "winrate": 0.16,
+      "top4": 0.5922,
+      "avg": 3.96,
+      "pickrate": 32.16
     },
     {
-      "name": "格雷布",
-      "tier": "T3",
-      "winrate": 0.1053,
-      "top4": 0.5683,
-      "avg": 4.15,
-      "pickrate": 20.57
+      "name": "洛卡拉",
+      "tier": "T2",
+      "winrate": 0.1293,
+      "top4": 0.5964,
+      "avg": 3.96,
+      "pickrate": 9.54
     },
     {
-      "name": "厨师曲奇",
-      "tier": "T3",
-      "winrate": 0.1481,
-      "top4": 0.5616,
-      "avg": 4.16,
-      "pickrate": 17.32
+      "name": "亡语者布莱克松",
+      "tier": "T2",
+      "winrate": 0.132,
+      "top4": 0.5974,
+      "avg": 3.96,
+      "pickrate": 18.2
     },
     {
-      "name": "永恒者托奇",
-      "tier": "T3",
-      "winrate": 0.1438,
-      "top4": 0.5604,
-      "avg": 4.16,
-      "pickrate": 22.41
+      "name": "布鲁坎",
+      "tier": "T2",
+      "winrate": 0.1414,
+      "top4": 0.6025,
+      "avg": 3.96,
+      "pickrate": 11.76
+    },
+    {
+      "name": "亚煞极",
+      "tier": "T2",
+      "winrate": 0.1435,
+      "top4": 0.6075,
+      "avg": 3.96,
+      "pickrate": 16.75
+    },
+    {
+      "name": "伊妮·积雷",
+      "tier": "T2",
+      "winrate": 0.1258,
+      "top4": 0.6077,
+      "avg": 3.96,
+      "pickrate": 14.63
     },
     {
       "name": "玛里苟斯",
-      "tier": "T3",
-      "winrate": 0.1344,
-      "top4": 0.5586,
-      "avg": 4.16,
-      "pickrate": 13.64
+      "tier": "T2",
+      "winrate": 0.1584,
+      "top4": 0.5953,
+      "avg": 3.96,
+      "pickrate": 14.07
     },
     {
-      "name": "吉恩，狼人国王",
-      "tier": "T3",
-      "winrate": 0.1767,
-      "top4": 0.5518,
-      "avg": 4.16,
-      "pickrate": 40.19
+      "name": "费林大使",
+      "tier": "T2",
+      "winrate": 0.182,
+      "top4": 0.5968,
+      "avg": 3.97,
+      "pickrate": 37.15
     },
     {
-      "name": "厄祖玛特",
-      "tier": "T3",
-      "winrate": 0.1296,
-      "top4": 0.557,
-      "avg": 4.16,
-      "pickrate": 7.69
+      "name": "大主教奥萨尔",
+      "tier": "T2",
+      "winrate": 0.1481,
+      "top4": 0.598,
+      "avg": 3.98,
+      "pickrate": 13.43
     },
     {
-      "name": "德纳修斯大帝",
-      "tier": "T3",
-      "winrate": 0.1741,
-      "top4": 0.5499,
-      "avg": 4.17,
-      "pickrate": 45.79
+      "name": "塔隆·血魔",
+      "tier": "T2",
+      "winrate": 0.1744,
+      "top4": 0.5862,
+      "avg": 3.98,
+      "pickrate": 36.01
     },
     {
-      "name": "奥妮克希亚",
-      "tier": "T3",
-      "winrate": 0.1164,
-      "top4": 0.5537,
-      "avg": 4.17,
-      "pickrate": 10.23
+      "name": "齐恩瓦拉",
+      "tier": "T2",
+      "winrate": 0.1307,
+      "top4": 0.6126,
+      "avg": 3.98,
+      "pickrate": 21.31
     },
     {
-      "name": "克隆大师泽里克",
-      "tier": "T3",
-      "winrate": 0.1639,
-      "top4": 0.542,
-      "avg": 4.18,
-      "pickrate": 31.51
+      "name": "伊莉斯·逐星",
+      "tier": "T2",
+      "winrate": 0.1692,
+      "top4": 0.5908,
+      "avg": 3.98,
+      "pickrate": 12.41
     },
     {
-      "name": "森林之王塞纳留斯",
-      "tier": "T3",
-      "winrate": 0.2005,
-      "top4": 0.5409,
-      "avg": 4.2,
-      "pickrate": 35.4
-    },
-    {
-      "name": "炎魔之王拉格纳罗斯",
-      "tier": "T3",
-      "winrate": 0.1155,
-      "top4": 0.5481,
-      "avg": 4.2,
-      "pickrate": 7.81
+      "name": "凯尔萨斯·逐日者",
+      "tier": "T2",
+      "winrate": 0.142,
+      "top4": 0.5923,
+      "avg": 3.99,
+      "pickrate": 13.05
     },
     {
       "name": "乐队经理精英牛头人酋长",
-      "tier": "T3",
-      "winrate": 0.158,
-      "top4": 0.532,
-      "avg": 4.21,
-      "pickrate": 21.59
+      "tier": "T2",
+      "winrate": 0.1822,
+      "top4": 0.5797,
+      "avg": 3.99,
+      "pickrate": 23.52
     },
     {
-      "name": "阿兰娜·逐星",
-      "tier": "T3",
-      "winrate": 0.1474,
-      "top4": 0.5478,
-      "avg": 4.21,
-      "pickrate": 14.08
+      "name": "辛达苟萨",
+      "tier": "T2",
+      "winrate": 0.1559,
+      "top4": 0.5893,
+      "avg": 3.99,
+      "pickrate": 15.38
     },
     {
-      "name": "劫匪之王托瓦格尔",
-      "tier": "T3",
-      "winrate": 0.1364,
-      "top4": 0.5436,
-      "avg": 4.22,
-      "pickrate": 11.41
+      "name": "加拉克苏斯大王",
+      "tier": "T2",
+      "winrate": 0.183,
+      "top4": 0.5805,
+      "avg": 4,
+      "pickrate": 36.08
     },
     {
-      "name": "疯狂金字塔",
-      "tier": "T3",
-      "winrate": 0.129,
-      "top4": 0.5364,
-      "avg": 4.22,
-      "pickrate": 8.39
+      "name": "霍格船长",
+      "tier": "T2",
+      "winrate": 0.1605,
+      "top4": 0.5834,
+      "avg": 4,
+      "pickrate": 24.35
     },
     {
-      "name": "库尔特鲁斯·陨烬",
-      "tier": "T3",
-      "winrate": 0.1394,
-      "top4": 0.538,
-      "avg": 4.23,
-      "pickrate": 10.13
+      "name": "钟表先生克劳沃斯",
+      "tier": "T2",
+      "winrate": 0.1787,
+      "top4": 0.5809,
+      "avg": 4.01,
+      "pickrate": 29.73
     },
     {
-      "name": "贸易亲王加里维克斯",
+      "name": "比格沃斯先生",
       "tier": "T3",
-      "winrate": 0.2039,
-      "top4": 0.531,
-      "avg": 4.23,
-      "pickrate": 27.14
-    },
-    {
-      "name": "刀锋女王凯瑞甘",
-      "tier": "T3",
-      "winrate": 0.1056,
-      "top4": 0.5387,
-      "avg": 4.26,
-      "pickrate": 5.13
-    },
-    {
-      "name": "基希克斯",
-      "tier": "T3",
-      "winrate": 0.1239,
-      "top4": 0.5434,
-      "avg": 4.26,
-      "pickrate": 18.3
-    },
-    {
-      "name": "阿塔尼斯",
-      "tier": "T3",
-      "winrate": 0.1304,
-      "top4": 0.5439,
-      "avg": 4.26,
-      "pickrate": 11.54
+      "winrate": 0.1635,
+      "top4": 0.584,
+      "avg": 4.01,
+      "pickrate": 14.54
     },
     {
       "name": "艾德温·范克里夫",
       "tier": "T3",
-      "winrate": 0.1117,
-      "top4": 0.5386,
-      "avg": 4.26,
-      "pickrate": 6.25
+      "winrate": 0.1228,
+      "top4": 0.5927,
+      "avg": 4.01,
+      "pickrate": 5.47
     },
     {
-      "name": "普崔塞德教授",
+      "name": "摩洛克·福尔摩斯",
       "tier": "T3",
-      "winrate": 0.1231,
-      "top4": 0.5514,
-      "avg": 4.26,
-      "pickrate": 10.99
+      "winrate": 0.1779,
+      "top4": 0.5753,
+      "avg": 4.02,
+      "pickrate": 17.46
     },
     {
-      "name": "辛达苟萨",
+      "name": "时光扭曲者克罗米",
       "tier": "T3",
-      "winrate": 0.1434,
-      "top4": 0.5413,
-      "avg": 4.27,
-      "pickrate": 15.35
+      "winrate": 0.1719,
+      "top4": 0.5816,
+      "avg": 4.02,
+      "pickrate": 14.11
     },
     {
-      "name": "古夫·符文图腾",
+      "name": "摇滚教父沃恩",
       "tier": "T3",
-      "winrate": 0.1422,
-      "top4": 0.5301,
-      "avg": 4.29,
-      "pickrate": 16.82
+      "winrate": 0.1844,
+      "top4": 0.5776,
+      "avg": 4.02,
+      "pickrate": 22.75
     },
     {
-      "name": "苔丝·格雷迈恩",
+      "name": "荷利戴医生",
       "tier": "T3",
-      "winrate": 0.1437,
-      "top4": 0.5252,
-      "avg": 4.29,
-      "pickrate": 20.71
+      "winrate": 0.1445,
+      "top4": 0.5853,
+      "avg": 4.03,
+      "pickrate": 12.16
+    },
+    {
+      "name": "德雷克塔尔",
+      "tier": "T3",
+      "winrate": 0.1705,
+      "top4": 0.587,
+      "avg": 4.04,
+      "pickrate": 21.91
+    },
+    {
+      "name": "阿塔尼斯",
+      "tier": "T3",
+      "winrate": 0.1048,
+      "top4": 0.6017,
+      "avg": 4.04,
+      "pickrate": 10.07
+    },
+    {
+      "name": "恐龙大师布莱恩",
+      "tier": "T3",
+      "winrate": 0.145,
+      "top4": 0.58,
+      "avg": 4.05,
+      "pickrate": 29.52
+    },
+    {
+      "name": "德纳修斯大帝",
+      "tier": "T3",
+      "winrate": 0.2067,
+      "top4": 0.5684,
+      "avg": 4.05,
+      "pickrate": 43.6
+    },
+    {
+      "name": "蛇眼",
+      "tier": "T3",
+      "winrate": 0.1618,
+      "top4": 0.575,
+      "avg": 4.06,
+      "pickrate": 26.27
+    },
+    {
+      "name": "恩佐斯",
+      "tier": "T3",
+      "winrate": 0.139,
+      "top4": 0.5787,
+      "avg": 4.06,
+      "pickrate": 20.48
+    },
+    {
+      "name": "了不起的杰弗里斯",
+      "tier": "T3",
+      "winrate": 0.1577,
+      "top4": 0.5819,
+      "avg": 4.06,
+      "pickrate": 20.02
     },
     {
       "name": "吉姆·雷诺",
       "tier": "T3",
-      "winrate": 0.1196,
-      "top4": 0.5043,
-      "avg": 4.33,
-      "pickrate": 11.18
+      "winrate": 0.1055,
+      "top4": 0.5963,
+      "avg": 4.06,
+      "pickrate": 9.65
+    },
+    {
+      "name": "预言者努波顿",
+      "tier": "T3",
+      "winrate": 0.1708,
+      "top4": 0.5729,
+      "avg": 4.06,
+      "pickrate": 13.89
+    },
+    {
+      "name": "贸易亲王加里维克斯",
+      "tier": "T3",
+      "winrate": 0.2301,
+      "top4": 0.5639,
+      "avg": 4.06,
+      "pickrate": 24.33
+    },
+    {
+      "name": "海盗帕奇斯",
+      "tier": "T3",
+      "winrate": 0.136,
+      "top4": 0.5828,
+      "avg": 4.06,
+      "pickrate": 20.58
+    },
+    {
+      "name": "斯尼德",
+      "tier": "T3",
+      "winrate": 0.1239,
+      "top4": 0.5841,
+      "avg": 4.07,
+      "pickrate": 9.71
+    },
+    {
+      "name": "吉恩，狼人国王",
+      "tier": "T3",
+      "winrate": 0.1956,
+      "top4": 0.571,
+      "avg": 4.07,
+      "pickrate": 35.88
     },
     {
       "name": "菌菇术士弗洛格尔",
       "tier": "T3",
-      "winrate": 0.1168,
-      "top4": 0.5199,
-      "avg": 4.35,
-      "pickrate": 11.88
+      "winrate": 0.1608,
+      "top4": 0.5861,
+      "avg": 4.07,
+      "pickrate": 10.81
+    },
+    {
+      "name": "玛维·影歌",
+      "tier": "T3",
+      "winrate": 0.1446,
+      "top4": 0.5644,
+      "avg": 4.07,
+      "pickrate": 8.66
+    },
+    {
+      "name": "疯狂金字塔",
+      "tier": "T3",
+      "winrate": 0.1325,
+      "top4": 0.5786,
+      "avg": 4.08,
+      "pickrate": 6.18
+    },
+    {
+      "name": "厄祖玛特",
+      "tier": "T3",
+      "winrate": 0.1323,
+      "top4": 0.5753,
+      "avg": 4.08,
+      "pickrate": 6.47
+    },
+    {
+      "name": "范达尔·雷矛",
+      "tier": "T3",
+      "winrate": 0.1639,
+      "top4": 0.5764,
+      "avg": 4.09,
+      "pickrate": 22.46
+    },
+    {
+      "name": "狂风之翼",
+      "tier": "T3",
+      "winrate": 0.1614,
+      "top4": 0.5642,
+      "avg": 4.1,
+      "pickrate": 15.29
+    },
+    {
+      "name": "古夫·符文图腾",
+      "tier": "T3",
+      "winrate": 0.1752,
+      "top4": 0.5651,
+      "avg": 4.11,
+      "pickrate": 16.51
+    },
+    {
+      "name": "劫匪之王托瓦格尔",
+      "tier": "T3",
+      "winrate": 0.1518,
+      "top4": 0.5688,
+      "avg": 4.11,
+      "pickrate": 8.39
+    },
+    {
+      "name": "炎魔之王拉格纳罗斯",
+      "tier": "T3",
+      "winrate": 0.096,
+      "top4": 0.5839,
+      "avg": 4.12,
+      "pickrate": 5.87
+    },
+    {
+      "name": "厨师曲奇",
+      "tier": "T3",
+      "winrate": 0.16,
+      "top4": 0.5644,
+      "avg": 4.12,
+      "pickrate": 14.25
+    },
+    {
+      "name": "阿莱克丝塔萨",
+      "tier": "T3",
+      "winrate": 0.2144,
+      "top4": 0.5497,
+      "avg": 4.12,
+      "pickrate": 27.8
+    },
+    {
+      "name": "至尊盗王拉法姆",
+      "tier": "T3",
+      "winrate": 0.1425,
+      "top4": 0.5576,
+      "avg": 4.12,
+      "pickrate": 12.49
+    },
+    {
+      "name": "泽瑞拉",
+      "tier": "T3",
+      "winrate": 0.14,
+      "top4": 0.5609,
+      "avg": 4.13,
+      "pickrate": 13.22
+    },
+    {
+      "name": "库尔特鲁斯·陨烬",
+      "tier": "T3",
+      "winrate": 0.159,
+      "top4": 0.5584,
+      "avg": 4.14,
+      "pickrate": 8.91
+    },
+    {
+      "name": "天空上尉库拉格",
+      "tier": "T3",
+      "winrate": 0.1653,
+      "top4": 0.5602,
+      "avg": 4.14,
+      "pickrate": 12.84
+    },
+    {
+      "name": "克隆大师泽里克",
+      "tier": "T3",
+      "winrate": 0.1832,
+      "top4": 0.5507,
+      "avg": 4.16,
+      "pickrate": 28.47
+    },
+    {
+      "name": "苔丝·格雷迈恩",
+      "tier": "T3",
+      "winrate": 0.1686,
+      "top4": 0.5471,
+      "avg": 4.17,
+      "pickrate": 22.76
+    },
+    {
+      "name": "林地守护者欧穆",
+      "tier": "T3",
+      "winrate": 0.1632,
+      "top4": 0.5587,
+      "avg": 4.17,
+      "pickrate": 17.67
+    },
+    {
+      "name": "典狱长",
+      "tier": "T3",
+      "winrate": 0.1652,
+      "top4": 0.5487,
+      "avg": 4.18,
+      "pickrate": 22.21
+    },
+    {
+      "name": "巫妖巴兹亚尔",
+      "tier": "T3",
+      "winrate": 0.1252,
+      "top4": 0.547,
+      "avg": 4.19,
+      "pickrate": 11.87
+    },
+    {
+      "name": "巴罗夫领主",
+      "tier": "T3",
+      "winrate": 0.1409,
+      "top4": 0.5409,
+      "avg": 4.28,
+      "pickrate": 12.12
+    },
+    {
+      "name": "阿兰娜·逐星",
+      "tier": "T3",
+      "winrate": 0.1646,
+      "top4": 0.527,
+      "avg": 4.28,
+      "pickrate": 11.18
+    },
+    {
+      "name": "格雷布",
+      "tier": "T3",
+      "winrate": 0.1224,
+      "top4": 0.5319,
+      "avg": 4.3,
+      "pickrate": 16.37
+    },
+    {
+      "name": "普崔塞德教授",
+      "tier": "T3",
+      "winrate": 0.1538,
+      "top4": 0.5039,
+      "avg": 4.33,
+      "pickrate": 9.32
+    },
+    {
+      "name": "雷诺·杰克逊",
+      "tier": "T3",
+      "winrate": 0.1692,
+      "top4": 0.515,
+      "avg": 4.33,
+      "pickrate": 30.53
+    },
+    {
+      "name": "奥妮克希亚",
+      "tier": "T3",
+      "winrate": 0.105,
+      "top4": 0.5215,
+      "avg": 4.33,
+      "pickrate": 7.41
+    },
+    {
+      "name": "森林之王塞纳留斯",
+      "tier": "T3",
+      "winrate": 0.1943,
+      "top4": 0.4957,
+      "avg": 4.46,
+      "pickrate": 26.21
     }
   ],
   "comps": [
     {
-      "key": "dragon_shield",
-      "name": "龙·执念圣盾",
+      "key": "pirate_bounty",
+      "name": "海盗·悬赏",
       "tier": "T0",
-      "top4": 0.7974,
-      "win": 0.2372,
-      "avg": 2.86,
-      "sample": 18658,
+      "top4": 0.7609,
+      "win": 0.2169,
+      "avg": 3.14,
+      "sample": 15925,
       "cards": [
-        {
-          "id": "BG29_813",
-          "name": "执念诗心龙",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG36_364",
-          "name": "希望信使",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG36_849",
-          "name": "英勇的巢母",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BGS_040",
-          "name": "红衣纳迪娜",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG36_241",
-          "name": "赤红守备巨龙",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BGS_034",
-          "name": "青铜守卫",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG34_889",
-          "name": "诺兹多姆的子嗣",
-          "status": "CYCLE",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "特莱斯塔斯，寄生之魂",
-        "玛维·影歌",
-        "沃金"
-      ],
-      "difficulty": "Easy",
-      "power": "A"
-    },
-    {
-      "key": "murloc_scam",
-      "name": "鱼人·下水道下毒",
-      "tier": "T0",
-      "top4": 0.7973,
-      "win": 0.2657,
-      "avg": 2.98,
-      "sample": 5793,
-      "cards": [
-        {
-          "id": "BG34_140",
-          "name": "飞行专家",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_700",
-          "name": "下水道逃生鱼人",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_318",
-          "name": "怒胆喷毒鱼人",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG23_318",
-          "name": "莽神火车王",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BGS_131",
-          "name": "致命的孢子",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_149",
-          "name": "气泡枪手",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG34_604",
-          "name": "英勇的逆袭者",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "奥拉基尔",
-        "伊利丹·怒风",
-        "乐队经理精英牛头人酋长"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "aberration_discard",
-      "name": "畸变怪·弃牌爆发",
-      "tier": "T0",
-      "top4": 0.745,
-      "win": 0.1475,
-      "avg": 3.23,
-      "sample": 16879,
-      "cards": [
-        {
-          "id": "BGFYM_005",
-          "name": "预言者阿菲拉斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_320",
-          "name": "神秘的克熙尔",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG26_ICC_901",
-          "name": "达卡莱附魔师",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_115",
-          "name": "梦魇侵蚀怪",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_300",
-          "name": "恩拉其唤冰者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG32_821",
-          "name": "邪火咒龙",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_318",
-          "name": "无面转化者",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "拉卡尼休",
-        "风暴之王托里姆",
-        "荷利戴医生"
-      ],
-      "difficulty": "Easy",
-      "power": "C"
-    },
-    {
-      "key": "neutral_tea_set",
-      "name": "全种族·神明喝茶",
-      "tier": "T0",
-      "top4": 0.7174,
-      "win": 0.1784,
-      "avg": 3.27,
-      "sample": 15848,
-      "cards": [
-        {
-          "id": "BG36_640",
-          "name": "守门融合怪",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG32_821",
-          "name": "邪火咒龙",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_370",
-          "name": "得胜的地卜术师",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG30_121",
-          "name": "热气球测绘员",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_104",
-          "name": "黑暗傀儡师",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "加拉克苏斯大王",
-        "钟表先生克劳沃斯",
-        "塔维什·雷矛"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "mech_apm",
-      "name": "机械·APM",
-      "tier": "T0",
-      "top4": 0.6798,
-      "win": 0.2264,
-      "avg": 3.3,
-      "sample": 16434,
-      "cards": [
-        {
-          "id": "BG36_367",
-          "name": "自动起床号",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_851",
-          "name": "火花破坏机",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG26_149",
-          "name": "极性B-Box拳手",
-          "status": "ADDON",
-          "role": "mid"
-        },
         {
           "id": "BG33_823",
           "name": "空军上将罗杰斯",
-          "status": "ADDON",
+          "status": "CORE",
           "role": "mid"
         },
         {
           "id": "BG33_825",
           "name": "骄傲的私掠者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_506",
-          "name": "复映无人机",
-          "status": "ADDON",
-          "role": "front"
-        }
-      ],
-      "heroes": [
-        "风暴之王托里姆",
-        "德雷克塔尔",
-        "阿塔尼斯"
-      ],
-      "difficulty": "Hard",
-      "power": "S"
-    },
-    {
-      "key": "mech_volumizer",
-      "name": "机械·扩音机",
-      "tier": "T1",
-      "top4": 0.6722,
-      "win": 0.2316,
-      "avg": 3.3,
-      "sample": 24785,
-      "cards": [
-        {
-          "id": "BG36_366",
-          "name": "机智的机器人",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG26_152",
-          "name": "多面辅助无人机",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG26_ICC_901",
-          "name": "达卡莱附魔师",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG26_149",
-          "name": "极性B-Box拳手",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_851",
-          "name": "火花破坏机",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_506",
-          "name": "复映无人机",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG34_171",
-          "name": "转运构筑机",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "风暴之王托里姆",
-        "范达尔·雷矛",
-        "德雷克塔尔"
-      ],
-      "difficulty": "Easy",
-      "power": "C"
-    },
-    {
-      "key": "murloc_end_of_turn",
-      "name": "鱼人·回合结束",
-      "tier": "T1",
-      "top4": 0.6785,
-      "win": 0.1946,
-      "avg": 3.37,
-      "sample": 2669,
-      "cards": [
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG22_403",
-          "name": "小瞎眼",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG26_ICC_901",
-          "name": "达卡莱附魔师",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG33_891",
-          "name": "魔鳍真菌学家",
           "status": "CORE",
           "role": "mid"
         },
         {
-          "id": "BG36_701",
-          "name": "海藻护卫",
-          "status": "ADDON",
-          "role": "back"
+          "id": "BG33_826",
+          "name": "老迈的船长",
+          "status": "CORE",
+          "role": "mid"
         },
         {
           "id": "BG32_821",
@@ -1343,19 +963,31 @@ const STATS = {
           "role": "back"
         },
         {
-          "id": "BG33_830",
-          "name": "艾萨拉的刀客",
+          "id": "BG_LOE_077",
+          "name": "布莱恩·铜须",
+          "status": "ADDON",
+          "role": "back"
+        },
+        {
+          "id": "BG26_817",
+          "name": "刀剑收藏家",
+          "status": "ADDON",
+          "role": "mid"
+        },
+        {
+          "id": "BG33_821",
+          "name": "船难海贼",
           "status": "ADDON",
           "role": "back"
         }
       ],
       "heroes": [
-        "特莱斯塔斯，寄生之魂",
         "钟表先生克劳沃斯",
-        "希尔瓦娜斯·风行者"
+        "希尔瓦娜斯·风行者",
+        "无限巨龙姆诺兹多"
       ],
       "difficulty": "Hard",
-      "power": "A"
+      "power": "B"
     },
     {
       "key": "naga_spellcraft",
@@ -1418,1033 +1050,13 @@ const STATS = {
       "power": "A"
     },
     {
-      "key": "quilboar_choose_one",
-      "name": "野猪人·抉择",
-      "tier": "T1",
-      "top4": 0.6519,
-      "win": 0.2937,
-      "avg": 3.41,
-      "sample": 13084,
-      "cards": [
-        {
-          "id": "BG31_323",
-          "name": "极速野猪骑士",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_331",
-          "name": "棘刺挖掘工",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_326",
-          "name": "健身搏猪",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG26_ICC_901",
-          "name": "达卡莱附魔师",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG31_327",
-          "name": "刺棘开拓者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_885",
-          "name": "鲜血精研者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_320",
-          "name": "坑谷矿工",
-          "status": "CYCLE",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "迦拉克隆",
-        "凯瑞尔·罗姆",
-        "堕落的乔治"
-      ],
-      "difficulty": "Medium",
-      "power": "B"
-    },
-    {
-      "key": "pirate_discover",
-      "name": "海盗·发现",
-      "tier": "T1",
-      "top4": 0.6717,
-      "win": 0.2249,
-      "avg": 3.46,
-      "sample": 20796,
-      "cards": [
-        {
-          "id": "BG36_344",
-          "name": "掠夺大师钩牙",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_523",
-          "name": "上进的逃兵",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_521",
-          "name": "铐住的哗变者",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_524",
-          "name": "海上勒索师",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_823",
-          "name": "空军上将罗杰斯",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG26_817",
-          "name": "刀剑收藏家",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "米罗克",
-        "扣子",
-        "死亡之翼"
-      ],
-      "difficulty": "Hard",
-      "power": "A"
-    },
-    {
-      "key": "demon_boost_shop",
-      "name": "恶魔·养酒馆",
-      "tier": "T1",
-      "top4": 0.6716,
-      "win": 0.1996,
-      "avg": 3.47,
-      "sample": 21843,
-      "cards": [
-        {
-          "id": "BG36_762",
-          "name": "恶魔干扰者",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG28_633",
-          "name": "邪能野猪人",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_731",
-          "name": "鬼影幻术师",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG21_004",
-          "name": "贪食的乌祖尔",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG36_621",
-          "name": "灵巧的逃亡者",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG36_503",
-          "name": "缚魂狱卒",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "钟表先生克劳沃斯",
-        "亡语者布莱克松",
-        "范达尔·雷矛"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "elemental_azerite",
-      "name": "元素·艾泽里特倒转",
-      "tier": "T1",
-      "top4": 0.6613,
-      "win": 0.1917,
-      "avg": 3.49,
-      "sample": 16351,
-      "cards": [
-        {
-          "id": "BG28_707",
-          "name": "活化艾泽里特",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_881",
-          "name": "魔网浮灵",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_701",
-          "name": "海藻护卫",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG22_403",
-          "name": "小瞎眼",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BGS_126",
-          "name": "野火元素",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "森林之王塞纳留斯",
-        "德雷克塔尔",
-        "沙德沃克"
-      ],
-      "difficulty": "Hard",
-      "power": "S"
-    },
-    {
-      "key": "aberration_deathrattle",
-      "name": "畸变怪·亡语",
-      "tier": "T2",
-      "top4": 0.6861,
-      "win": 0.0956,
-      "avg": 3.55,
-      "sample": 6780,
-      "cards": [
-        {
-          "id": "BG36_318",
-          "name": "无面转化者",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG25_354",
-          "name": "提图斯·瑞文戴尔",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_101",
-          "name": "强制躺平怪",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_208",
-          "name": "逐亡陆行鸟",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_103",
-          "name": "恩拉其工兵",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_115",
-          "name": "梦魇侵蚀怪",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG33_823",
-          "name": "空军上将罗杰斯",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "死亡之翼",
-        "堕落的乔治",
-        "风暴之王托里姆"
-      ],
-      "difficulty": "Easy",
-      "power": "B"
-    },
-    {
-      "key": "undead_apm",
-      "name": "亡灵·纺织工复生",
-      "tier": "T2",
-      "top4": 0.6563,
-      "win": 0.1582,
-      "avg": 3.57,
-      "sample": 4037,
-      "cards": [
-        {
-          "id": "BG33_823",
-          "name": "空军上将罗杰斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_825",
-          "name": "骄傲的私掠者",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG34_692",
-          "name": "被遗忘者纺织工",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_515",
-          "name": "时尚魅影",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_835",
-          "name": "致命打击者",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG25_010",
-          "name": "断手被遗忘者",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "贸易亲王加里维克斯",
-        "奥妮克希亚",
-        "雷诺·杰克逊"
-      ],
-      "difficulty": "Medium",
-      "power": "S"
-    },
-    {
-      "key": "elemental_tempest",
-      "name": "元素·风暴",
-      "tier": "T2",
-      "top4": 0.6355,
-      "win": 0.1826,
-      "avg": 3.6,
-      "sample": 4963,
-      "cards": [
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_352",
-          "name": "无羁雷暴",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG34_858",
-          "name": "空气亡魂",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_701",
-          "name": "海藻护卫",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG26_175",
-          "name": "惊喜元素",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BGS_123",
-          "name": "酒馆旋风",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG28_707",
-          "name": "活化艾泽里特",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "尤格-萨隆",
-        "森林之王塞纳留斯",
-        "德雷克塔尔"
-      ],
-      "difficulty": "Hard",
-      "power": "A"
-    },
-    {
-      "key": "quilboar_felboar_spam",
-      "name": "野猪人·邪能鲜血",
-      "tier": "T2",
-      "top4": 0.6252,
-      "win": 0.1545,
-      "avg": 3.61,
-      "sample": 9044,
-      "cards": [
-        {
-          "id": "BG28_633",
-          "name": "邪能野猪人",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_762",
-          "name": "恶魔干扰者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_823",
-          "name": "空军上将罗杰斯",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_825",
-          "name": "骄傲的私掠者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG30_121",
-          "name": "热气球测绘员",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "钟表先生克劳沃斯",
-        "拉卡尼休",
-        "德雷克塔尔"
-      ],
-      "difficulty": "Hard",
-      "power": "S"
-    },
-    {
-      "key": "undead_eternal_knight",
-      "name": "亡灵·永恒骑士",
-      "tier": "T2",
-      "top4": 0.6475,
-      "win": 0.1152,
-      "avg": 3.63,
-      "sample": 10497,
-      "cards": [
-        {
-          "id": "BG25_008",
-          "name": "永恒骑士",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG25_009",
-          "name": "永恒召唤者",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_848",
-          "name": "小巫妖囤积者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG25_354",
-          "name": "提图斯·瑞文戴尔",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG28_309",
-          "name": "木乃伊工匠",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_515",
-          "name": "时尚魅影",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_511",
-          "name": "丧钟死灵",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "疯狂金字塔",
-        "塔隆·血魔",
-        "范达尔·雷矛"
-      ],
-      "difficulty": "Easy",
-      "power": "C"
-    },
-    {
-      "key": "murloc_handbuff",
-      "name": "鱼人·手牌 buff",
-      "tier": "T2",
-      "top4": 0.6607,
-      "win": 0.127,
-      "avg": 3.63,
-      "sample": 11731,
-      "cards": [
-        {
-          "id": "BG26_354",
-          "name": "合唱鱼人",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_703",
-          "name": "暮光猎潮者",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG32_330",
-          "name": "好斗的斥候",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG27_556",
-          "name": "凶饿的觅食者",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG33_891",
-          "name": "魔鳍真菌学家",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "穆克拉",
-        "风暴之王托里姆",
-        "凯尔萨斯·逐日者"
-      ],
-      "difficulty": "Hard",
-      "power": "B"
-    },
-    {
-      "key": "undead_butcher",
-      "name": "亡灵·屠夫",
-      "tier": "T2",
-      "top4": 0.6376,
-      "win": 0.162,
-      "avg": 3.69,
-      "sample": 17053,
-      "cards": [
-        {
-          "id": "BG32_324",
-          "name": "德鲁斯特堕落屠夫",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_515",
-          "name": "时尚魅影",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG32_880",
-          "name": "友善的恶鬼",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG25_354",
-          "name": "提图斯·瑞文戴尔",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG28_309",
-          "name": "木乃伊工匠",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_511",
-          "name": "丧钟死灵",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_835",
-          "name": "致命打击者",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "巫妖王",
-        "塔维什·雷矛",
-        "奥妮克希亚"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "dragon_spell_power",
-      "name": "龙·法强",
-      "tier": "T2",
-      "top4": 0.6198,
-      "win": 0.1251,
-      "avg": 3.73,
-      "sample": 15514,
-      "cards": [
-        {
-          "id": "BG36_241",
-          "name": "赤红守备巨龙",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG29_813",
-          "name": "执念诗心龙",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG36_245",
-          "name": "符文奥术师",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG32_821",
-          "name": "邪火咒龙",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BGS_040",
-          "name": "红衣纳迪娜",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG36_243",
-          "name": "天诞逃生飞龙",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "拉卡尼休",
-        "奥拉基尔",
-        "伟大的阿卡扎曼扎拉克"
-      ],
-      "difficulty": "Easy",
-      "power": "B"
-    },
-    {
-      "key": "beast_lobster",
-      "name": "野兽·龙虾",
-      "tier": "T3",
-      "top4": 0.5911,
-      "win": 0.2198,
-      "avg": 3.78,
-      "sample": 50374,
-      "cards": [
-        {
-          "id": "BG36_202",
-          "name": "美味龙虾",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG25_354",
-          "name": "提图斯·瑞文戴尔",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_208",
-          "name": "逐亡陆行鸟",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_204",
-          "name": "猎头狮鹫",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_210",
-          "name": "囤食土狼",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG25_016",
-          "name": "辛多雷直射手",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG36_201",
-          "name": "深潜狮子鱼",
-          "status": "ADDON",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "堕落的乔治",
-        "伊利丹·怒风",
-        "摩洛克·福尔摩斯"
-      ],
-      "difficulty": "Medium",
-      "power": "S"
-    },
-    {
-      "key": "mech_glambot",
-      "name": "机械·魅力机器人",
-      "tier": "T3",
-      "top4": 0.6158,
-      "win": 0.1408,
-      "avg": 3.87,
-      "sample": 4798,
-      "cards": [
-        {
-          "id": "BG36_853",
-          "name": "炫彩机器人",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG26_152",
-          "name": "多面辅助无人机",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG26_ICC_901",
-          "name": "达卡莱附魔师",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_764",
-          "name": "机鳍鱼人",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_854",
-          "name": "救援机器人",
-          "status": "ADDON",
-          "role": "front"
-        }
-      ],
-      "heroes": [
-        "范达尔·雷矛",
-        "德雷克塔尔",
-        "帕奇维克"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "beast_leviathan",
-      "name": "野兽·巨兽",
-      "tier": "T3",
-      "top4": 0.5997,
-      "win": 0.0848,
-      "avg": 3.89,
-      "sample": 3992,
-      "cards": [
-        {
-          "id": "BG35_602",
-          "name": "深潜巨兽",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG26_802",
-          "name": "香蕉猛猿",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_604",
-          "name": "下水道老鼠头目",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG36_204",
-          "name": "猎头狮鹫",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_809",
-          "name": "绿松石飞掠虫",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_209",
-          "name": "暴虐巨蝎",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG25_354",
-          "name": "提图斯·瑞文戴尔",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "无限巨龙姆诺兹多",
-        "恩佐斯",
-        "特莱斯塔斯，寄生之魂"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "beast_beetle",
-      "name": "野兽·甲虫",
-      "tier": "T3",
-      "top4": 0.6088,
-      "win": 0.1038,
-      "avg": 3.9,
-      "sample": 11310,
-      "cards": [
-        {
-          "id": "BG36_209",
-          "name": "暴虐巨蝎",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG31_809",
-          "name": "绿松石飞掠虫",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG36_204",
-          "name": "猎头狮鹫",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG26_802",
-          "name": "香蕉猛猿",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG31_801",
-          "name": "森林游虫",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG31_803",
-          "name": "嗡鸣害虫",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG25_354",
-          "name": "提图斯·瑞文戴尔",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "迦拉克隆",
-        "沃金",
-        "炎魔之王拉格纳罗斯"
-      ],
-      "difficulty": "Medium",
-      "power": "A"
-    },
-    {
-      "key": "pirate_bounty",
-      "name": "海盗·悬赏",
-      "tier": "T3",
-      "top4": 0.5602,
-      "win": 0.1047,
-      "avg": 3.9,
-      "sample": 6490,
-      "cards": [
-        {
-          "id": "BG33_823",
-          "name": "空军上将罗杰斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_825",
-          "name": "骄傲的私掠者",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG32_821",
-          "name": "邪火咒龙",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG26_817",
-          "name": "刀剑收藏家",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_523",
-          "name": "上进的逃兵",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_369",
-          "name": "贪婪的诈骗犯",
-          "status": "CYCLE",
-          "role": "mid"
-        }
-      ],
-      "heroes": [
-        "奥拉基尔",
-        "希尔瓦娜斯·风行者",
-        "钟表先生克劳沃斯"
-      ],
-      "difficulty": "Hard",
-      "power": "B"
-    },
-    {
       "key": "demon_self_damage",
       "name": "恶魔·自伤",
-      "tier": "T3",
-      "top4": 0.5919,
-      "win": 0.1097,
-      "avg": 3.93,
-      "sample": 29272,
+      "tier": "T2",
+      "top4": 0.6261,
+      "win": 0.2061,
+      "avg": 3.72,
+      "sample": 19988,
       "cards": [
         {
           "id": "BGS_004",
@@ -2465,2877 +1077,1586 @@ const STATS = {
           "role": "mid"
         },
         {
-          "id": "BG36_733",
-          "name": "艾瑞达逃脱大师",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_762",
-          "name": "恶魔干扰者",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
           "id": "BG_LOE_077",
           "name": "布莱恩·铜须",
+          "status": "CORE",
+          "role": "back"
+        },
+        {
+          "id": "BG26_523",
+          "name": "提克迪奥斯",
           "status": "CORE",
           "role": "back"
         },
         {
           "id": "BG26_524",
           "name": "舞蹈王子玛克扎尔",
+          "status": "CORE",
+          "role": "mid"
+        },
+        {
+          "id": "BG32_892",
+          "name": "梦境审判官",
           "status": "ADDON",
           "role": "mid"
         }
       ],
       "heroes": [
-        "加拉克苏斯大王",
         "钟表先生克劳沃斯",
-        "钩牙船长"
-      ],
-      "difficulty": "Hard",
-      "power": "A"
-    },
-    {
-      "key": "quilboar_gem_spam",
-      "name": "野猪人·宝石",
-      "tier": "T3",
-      "top4": 0.5628,
-      "win": 0.1257,
-      "avg": 3.97,
-      "sample": 25596,
-      "cards": [
-        {
-          "id": "BG30_121",
-          "name": "热气球测绘员",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG28_583",
-          "name": "地卜大师鲁古格",
-          "status": "CORE",
-          "role": "front"
-        },
-        {
-          "id": "BG36_331",
-          "name": "棘刺挖掘工",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG35_883",
-          "name": "巴琳达·斯通赫尔斯",
-          "status": "CORE",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_370",
-          "name": "得胜的地卜术师",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG33_885",
-          "name": "鲜血精研者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG34_684",
-          "name": "堑壕斗士",
-          "status": "ADDON",
-          "role": "back"
-        }
-      ],
-      "heroes": [
-        "德雷克塔尔",
-        "范达尔·雷矛",
-        "伊利丹·怒风"
+        "迦拉克隆",
+        "洛卡拉"
       ],
       "difficulty": "Medium",
-      "power": "C"
-    },
-    {
-      "key": "dragon_kalecgos",
-      "name": "龙·卡雷苟斯",
-      "tier": "T3",
-      "top4": 0.5635,
-      "win": 0.084,
-      "avg": 4.06,
-      "sample": 7423,
-      "cards": [
-        {
-          "id": "BGS_041",
-          "name": "奥术守护者卡雷苟斯",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG_LOE_077",
-          "name": "布莱恩·铜须",
-          "status": "CORE",
-          "role": "back"
-        },
-        {
-          "id": "BG29_813",
-          "name": "执念诗心龙",
-          "status": "ADDON",
-          "role": "front"
-        },
-        {
-          "id": "BG34_633",
-          "name": "龙族看护员",
-          "status": "ADDON",
-          "role": "back"
-        },
-        {
-          "id": "BG36_242",
-          "name": "青铜时光行者",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG36_243",
-          "name": "天诞逃生飞龙",
-          "status": "ADDON",
-          "role": "mid"
-        },
-        {
-          "id": "BG24_500",
-          "name": "琥珀卫士",
-          "status": "ADDON",
-          "role": "front"
-        }
-      ],
-      "heroes": [
-        "沃金",
-        "挂机的阿凯",
-        "凯瑞尔·罗姆"
-      ],
-      "difficulty": "Easy",
-      "power": "C"
+      "power": "S"
     }
   ],
   "heroComps": {
-    "梦魇之王萨维斯": [
+    "大头目梵妮莎": [
       {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.67,
-        "sample": 207
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.98,
-        "sample": 99
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.06,
-        "sample": 201
-      }
-    ],
-    "因葛，钢铁颂歌": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.98,
-        "sample": 45
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.01,
-        "sample": 112
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.22,
-        "sample": 85
-      }
-    ],
-    "阿莱克丝塔萨": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.61,
-        "sample": 240
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.1,
-        "sample": 45
-      },
-      {
-        "key": "dragon_spell_power",
-        "name": "龙·法强",
-        "tier": "T2",
-        "avg": 3.82,
-        "sample": 239
-      }
-    ],
-    "经理马林": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.7,
-        "sample": 112
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.73,
-        "sample": 197
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.04,
-        "sample": 191
-      }
-    ],
-    "钩牙船长": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.82,
-        "sample": 42
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
         "tier": "T0",
         "avg": 3.12,
-        "sample": 90
+        "sample": 127
       },
       {
-        "key": "undead_apm",
-        "name": "亡灵·纺织工复生",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
         "tier": "T2",
-        "avg": 3.16,
-        "sample": 34
-      }
-    ],
-    "希拉斯·暗月": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.89,
-        "sample": 33
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.98,
-        "sample": 122
-      },
-      {
-        "key": "quilboar_felboar_spam",
-        "name": "野猪人·邪能鲜血",
-        "tier": "T2",
-        "avg": 3.26,
-        "sample": 74
-      }
-    ],
-    "吉恩，狼人国王": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.89,
-        "sample": 169
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 2.98,
-        "sample": 193
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.08,
-        "sample": 153
-      }
-    ],
-    "沃金": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.53,
-        "sample": 124
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.82,
-        "sample": 31
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3,
-        "sample": 122
-      }
-    ],
-    "迦拉克隆": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.67,
-        "sample": 186
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 2.9,
-        "sample": 144
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.94,
-        "sample": 50
-      }
-    ],
-    "尤格-萨隆": [
-      {
-        "key": "elemental_tempest",
-        "name": "元素·风暴",
-        "tier": "T2",
-        "avg": 2.82,
-        "sample": 55
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.88,
-        "sample": 145
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.04,
-        "sample": 57
-      }
-    ],
-    "诺兹多姆": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.73,
-        "sample": 31
-      },
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.08,
-        "sample": 93
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.17,
-        "sample": 93
-      }
-    ],
-    "希尔瓦娜斯·风行者": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.71,
-        "sample": 97
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.96,
-        "sample": 46
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3,
-        "sample": 137
-      }
-    ],
-    "了不起的杰弗里斯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.65,
-        "sample": 86
-      },
-      {
-        "key": "demon_boost_shop",
-        "name": "恶魔·养酒馆",
-        "tier": "T1",
-        "avg": 3.2,
-        "sample": 104
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.23,
-        "sample": 105
-      }
-    ],
-    "古夫·符文图腾": [
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.17,
-        "sample": 90
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.18,
-        "sample": 97
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.21,
-        "sample": 85
-      }
-    ],
-    "无限巨龙姆诺兹多": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.71,
-        "sample": 134
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.88,
-        "sample": 34
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.96,
-        "sample": 98
-      }
-    ],
-    "苔丝·格雷迈恩": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.11,
-        "sample": 100
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.26,
-        "sample": 108
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.33,
-        "sample": 91
-      }
-    ],
-    "斯尼德": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.54,
-        "sample": 80
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.09,
-        "sample": 54
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.36,
-        "sample": 88
-      }
-    ],
-    "洛，在世传奇": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.85,
-        "sample": 165
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.01,
-        "sample": 57
-      },
-      {
-        "key": "elemental_tempest",
-        "name": "元素·风暴",
-        "tier": "T2",
-        "avg": 3.26,
-        "sample": 52
-      }
-    ],
-    "吞噬者穆坦努斯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.81,
-        "sample": 142
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.22,
-        "sample": 105
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
-        "tier": "T2",
-        "avg": 3.3,
-        "sample": 52
-      }
-    ],
-    "提克特斯": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.53,
-        "sample": 59
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.96,
-        "sample": 159
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.25,
-        "sample": 139
-      }
-    ],
-    "尤朵拉船长": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.67,
-        "sample": 161
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.05,
-        "sample": 137
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.12,
-        "sample": 153
-      }
-    ],
-    "伊瑟拉": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.87,
-        "sample": 239
-      },
-      {
-        "key": "dragon_spell_power",
-        "name": "龙·法强",
-        "tier": "T2",
-        "avg": 3.77,
-        "sample": 228
-      },
-      {
-        "key": "dragon_kalecgos",
-        "name": "龙·卡雷苟斯",
-        "tier": "T3",
-        "avg": 3.92,
-        "sample": 171
-      }
-    ],
-    "比格沃斯先生": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.01,
-        "sample": 113
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.06,
-        "sample": 114
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.11,
-        "sample": 113
-      }
-    ],
-    "雷诺·杰克逊": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.86,
-        "sample": 182
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.97,
-        "sample": 89
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.99,
-        "sample": 175
-      }
-    ],
-    "范达尔·雷矛": [
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 2.78,
-        "sample": 179
-      },
-      {
-        "key": "mech_glambot",
-        "name": "机械·魅力机器人",
-        "tier": "T3",
-        "avg": 2.98,
-        "sample": 45
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.02,
-        "sample": 62
-      }
-    ],
-    "芬利·莫格顿爵士": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.82,
-        "sample": 92
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.95,
-        "sample": 164
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.19,
-        "sample": 151
-      }
-    ],
-    "永恒者托奇": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.7,
+        "avg": 3.73,
         "sample": 125
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.23,
-        "sample": 118
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.4,
-        "sample": 138
-      }
-    ],
-    "风暴之王托里姆": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.63,
-        "sample": 94
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 2.68,
-        "sample": 236
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 2.72,
-        "sample": 236
-      }
-    ],
-    "克隆大师泽里克": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.03,
-        "sample": 82
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.14,
-        "sample": 131
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.15,
-        "sample": 129
-      }
-    ],
-    "扣子": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.5,
-        "sample": 85
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.74,
-        "sample": 191
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.02,
-        "sample": 196
-      }
-    ],
-    "蛇眼": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.61,
-        "sample": 54
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.94,
-        "sample": 165
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.16,
-        "sample": 140
-      }
-    ],
-    "布鲁坎": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.79,
-        "sample": 107
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.24,
-        "sample": 64
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.28,
-        "sample": 83
-      }
-    ],
-    "泰瑟兰·血望者": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.98,
-        "sample": 80
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
-        "tier": "T2",
-        "avg": 3.14,
-        "sample": 33
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.24,
-        "sample": 92
-      }
-    ],
-    "奥拉基尔": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.27,
-        "sample": 57
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.55,
-        "sample": 174
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.01,
-        "sample": 159
-      }
-    ],
-    "大主教奥萨尔": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.83,
-        "sample": 87
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.02,
-        "sample": 31
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.2,
-        "sample": 62
-      }
-    ],
-    "天空上尉库拉格": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.7,
-        "sample": 106
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.19,
-        "sample": 52
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.29,
-        "sample": 99
-      }
-    ],
-    "堕落的乔治": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.74,
-        "sample": 164
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.81,
-        "sample": 74
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
-        "tier": "T2",
-        "avg": 2.92,
-        "sample": 42
-      }
-    ],
-    "厨师曲奇": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.04,
-        "sample": 94
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.23,
-        "sample": 86
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.33,
-        "sample": 113
-      }
-    ],
-    "疯狂金字塔": [
-      {
-        "key": "undead_eternal_knight",
-        "name": "亡灵·永恒骑士",
-        "tier": "T2",
-        "avg": 2.97,
-        "sample": 32
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.17,
-        "sample": 45
-      },
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.17,
-        "sample": 46
-      }
-    ],
-    "死亡之翼": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.82,
-        "sample": 114
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
-        "tier": "T2",
-        "avg": 2.87,
-        "sample": 30
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.02,
-        "sample": 59
-      }
-    ],
-    "乐队经理精英牛头人酋长": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.46,
-        "sample": 38
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.27,
-        "sample": 122
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.33,
-        "sample": 148
-      }
-    ],
-    "伊莉斯·逐星": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.03,
-        "sample": 84
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.16,
-        "sample": 93
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
-        "tier": "T2",
-        "avg": 3.16,
-        "sample": 41
-      }
-    ],
-    "瓦托格尔女王": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.85,
-        "sample": 93
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.86,
-        "sample": 33
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.3,
-        "sample": 71
-      }
-    ],
-    "穆克拉": [
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 2.87,
-        "sample": 65
-      },
-      {
-        "key": "murloc_handbuff",
-        "name": "鱼人·手牌 buff",
-        "tier": "T2",
-        "avg": 2.94,
-        "sample": 74
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.12,
-        "sample": 118
-      }
-    ],
-    "森林之王塞纳留斯": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.66,
-        "sample": 67
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.88,
-        "sample": 170
-      },
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 2.94,
-        "sample": 156
       }
     ],
     "狂风之翼": [
       {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
         "tier": "T0",
-        "avg": 2.86,
-        "sample": 114
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.02,
-        "sample": 130
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.11,
-        "sample": 115
-      }
-    ],
-    "阮大师": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.76,
-        "sample": 171
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.92,
-        "sample": 92
-      },
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 3.11,
-        "sample": 44
-      }
-    ],
-    "斯卡布斯·刀油": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.66,
-        "sample": 46
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.12,
-        "sample": 114
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.4,
-        "sample": 111
-      }
-    ],
-    "米尔豪斯·法力风暴": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.95,
-        "sample": 54
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 2.97,
-        "sample": 65
-      },
-      {
-        "key": "demon_boost_shop",
-        "name": "恶魔·养酒馆",
-        "tier": "T1",
-        "avg": 3.38,
-        "sample": 71
-      }
-    ],
-    "德纳修斯大帝": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.89,
-        "sample": 176
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.93,
-        "sample": 88
-      },
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 3,
-        "sample": 78
-      }
-    ],
-    "凯瑞尔·罗姆": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.83,
-        "sample": 170
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 2.94,
-        "sample": 105
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.12,
-        "sample": 51
-      }
-    ],
-    "帕奇维克": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.71,
-        "sample": 143
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.8,
-        "sample": 84
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.03,
-        "sample": 146
-      }
-    ],
-    "塔隆·血魔": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.71,
-        "sample": 41
-      },
-      {
-        "key": "undead_eternal_knight",
-        "name": "亡灵·永恒骑士",
-        "tier": "T2",
-        "avg": 3.02,
-        "sample": 174
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.1,
-        "sample": 45
-      }
-    ],
-    "劫匪之王托瓦格尔": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.14,
-        "sample": 70
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.32,
-        "sample": 78
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.38,
-        "sample": 32
-      }
-    ],
-    "摩洛克·福尔摩斯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.79,
-        "sample": 104
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.9,
-        "sample": 31
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.13,
-        "sample": 114
-      }
-    ],
-    "费林大使": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.89,
-        "sample": 173
-      },
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 3.09,
-        "sample": 56
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.15,
-        "sample": 108
-      }
-    ],
-    "伟大的阿卡扎曼扎拉克": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.71,
-        "sample": 98
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.79,
-        "sample": 74
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.14,
-        "sample": 129
-      }
-    ],
-    "钟表先生克劳沃斯": [
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.78,
-        "sample": 123
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.84,
-        "sample": 93
-      },
-      {
-        "key": "quilboar_felboar_spam",
-        "name": "野猪人·邪能鲜血",
-        "tier": "T2",
-        "avg": 2.86,
-        "sample": 99
-      }
-    ],
-    "玛维·影歌": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.53,
-        "sample": 58
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3,
-        "sample": 31
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.25,
-        "sample": 78
-      }
-    ],
-    "辛达苟萨": [
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.18,
-        "sample": 103
-      },
-      {
-        "key": "murloc_handbuff",
-        "name": "鱼人·手牌 buff",
-        "tier": "T2",
-        "avg": 3.27,
-        "sample": 53
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.29,
-        "sample": 39
-      }
-    ],
-    "舞者达瑞尔": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.05,
-        "sample": 121
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.1,
-        "sample": 109
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.12,
-        "sample": 43
-      }
-    ],
-    "林地守护者欧穆": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.75,
-        "sample": 136
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.97,
-        "sample": 50
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.22,
-        "sample": 130
-      }
-    ],
-    "挂机的阿凯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.67,
-        "sample": 189
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.01,
-        "sample": 79
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.04,
-        "sample": 197
-      }
-    ],
-    "洛卡拉": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.05,
-        "sample": 81
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.15,
-        "sample": 56
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.26,
-        "sample": 44
-      }
-    ],
-    "特莱斯塔斯，寄生之魂": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.37,
-        "sample": 216
-      },
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 2.77,
-        "sample": 79
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 2.83,
-        "sample": 221
-      }
-    ],
-    "阿兰娜·逐星": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.93,
-        "sample": 30
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.18,
-        "sample": 85
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.19,
-        "sample": 100
-      }
-    ],
-    "泽瑞拉": [
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.23,
-        "sample": 83
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.35,
-        "sample": 79
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.38,
-        "sample": 138
-      }
-    ],
-    "拉卡尼休": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.67,
-        "sample": 148
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 2.75,
-        "sample": 164
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.97,
-        "sample": 115
-      }
-    ],
-    "时光扭曲者克罗米": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.88,
-        "sample": 42
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.96,
-        "sample": 99
-      },
-      {
-        "key": "demon_boost_shop",
-        "name": "恶魔·养酒馆",
-        "tier": "T1",
-        "avg": 3.09,
-        "sample": 107
-      }
-    ],
-    "凯尔萨斯·逐日者": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.94,
-        "sample": 99
-      },
-      {
-        "key": "murloc_handbuff",
-        "name": "鱼人·手牌 buff",
-        "tier": "T2",
-        "avg": 3.1,
-        "sample": 71
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.14,
-        "sample": 83
-      }
-    ],
-    "沙德沃克": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.88,
-        "sample": 125
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.97,
-        "sample": 105
-      },
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 3.02,
-        "sample": 58
-      }
-    ],
-    "萨鲁法尔大王": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.58,
-        "sample": 79
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.16,
-        "sample": 46
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.25,
+        "avg": 3.43,
         "sample": 59
-      }
-    ],
-    "艾德温·范克里夫": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.21,
-        "sample": 39
       },
       {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.32,
-        "sample": 31
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.49,
-        "sample": 45
-      }
-    ],
-    "巫妖王": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.51,
-        "sample": 43
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.77,
-        "sample": 61
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
         "tier": "T2",
-        "avg": 3.01,
-        "sample": 70
-      }
-    ],
-    "瓦尔登·晨拥": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.66,
-        "sample": 102
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.03,
-        "sample": 85
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.36,
+        "avg": 4.05,
         "sample": 69
       }
     ],
-    "巴罗夫领主": [
+    "经理马林": [
       {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.81,
-        "sample": 95
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 2.96,
-        "sample": 117
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.07,
-        "sample": 54
-      }
-    ],
-    "摇滚教父沃恩": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.77,
-        "sample": 101
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.13,
-        "sample": 56
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.18,
-        "sample": 155
-      }
-    ],
-    "鼠王": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.85,
-        "sample": 93
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.98,
-        "sample": 40
-      },
-      {
-        "key": "pirate_discover",
-        "name": "海盗·发现",
-        "tier": "T1",
-        "avg": 3.17,
-        "sample": 117
-      }
-    ],
-    "预言者努波顿": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.1,
-        "sample": 92
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.1,
-        "sample": 46
-      },
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.13,
-        "sample": 97
-      }
-    ],
-    "强化机器人": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.73,
-        "sample": 97
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.1,
-        "sample": 173
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.14,
-        "sample": 110
-      }
-    ],
-    "恐龙大师布莱恩": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
         "tier": "T0",
         "avg": 2.83,
-        "sample": 128
+        "sample": 119
       },
       {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.92,
-        "sample": 126
-      },
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 3.35,
-        "sample": 108
-      }
-    ],
-    "米罗克": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.79,
-        "sample": 99
-      },
-      {
-        "key": "pirate_discover",
-        "name": "海盗·发现",
-        "tier": "T1",
-        "avg": 2.92,
-        "sample": 142
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.93,
-        "sample": 46
-      }
-    ],
-    "库尔特鲁斯·陨烬": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.01,
-        "sample": 48
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.21,
-        "sample": 45
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.34,
-        "sample": 48
-      }
-    ],
-    "塔维什·雷矛": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.89,
-        "sample": 51
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.91,
-        "sample": 98
-      },
-      {
-        "key": "undead_butcher",
-        "name": "亡灵·屠夫",
-        "tier": "T2",
-        "avg": 3.2,
-        "sample": 111
-      }
-    ],
-    "馆长": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.64,
-        "sample": 35
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.03,
-        "sample": 59
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.05,
-        "sample": 89
-      }
-    ],
-    "贸易亲王加里维克斯": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.52,
-        "sample": 52
-      },
-      {
-        "key": "undead_apm",
-        "name": "亡灵·纺织工复生",
-        "tier": "T2",
-        "avg": 2.86,
-        "sample": 37
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 2.98,
-        "sample": 93
-      }
-    ],
-    "德雷克塔尔": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.53,
-        "sample": 66
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 2.82,
-        "sample": 188
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 2.85,
-        "sample": 129
-      }
-    ],
-    "炎魔之王拉格纳罗斯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.95,
-        "sample": 54
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.24,
-        "sample": 76
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.27,
-        "sample": 49
-      }
-    ],
-    "玛里苟斯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.03,
-        "sample": 76
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.41,
-        "sample": 81
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.42,
-        "sample": 100
-      }
-    ],
-    "荷利戴医生": [
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 2.87,
-        "sample": 102
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.05,
-        "sample": 74
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.09,
-        "sample": 94
-      }
-    ],
-    "基希克斯": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.62,
-        "sample": 43
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.3,
-        "sample": 144
-      },
-      {
-        "key": "quilboar_felboar_spam",
-        "name": "野猪人·邪能鲜血",
-        "tier": "T2",
-        "avg": 3.48,
-        "sample": 31
-      }
-    ],
-    "亚煞极": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.08,
-        "sample": 96
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.24,
-        "sample": 74
-      },
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 3.37,
-        "sample": 35
-      }
-    ],
-    "至尊盗王拉法姆": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 2.83,
-        "sample": 56
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.09,
-        "sample": 42
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.12,
-        "sample": 70
-      }
-    ],
-    "詹迪斯·巴罗夫": [
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.17,
-        "sample": 41
-      },
-      {
-        "key": "pirate_discover",
-        "name": "海盗·发现",
-        "tier": "T1",
-        "avg": 3.3,
-        "sample": 49
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.47,
-        "sample": 71
-      }
-    ],
-    "厄祖玛特": [
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.09,
-        "sample": 39
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.14,
-        "sample": 36
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.2,
-        "sample": 50
-      }
-    ],
-    "克苏恩": [
-      {
-        "key": "pirate_discover",
-        "name": "海盗·发现",
-        "tier": "T1",
-        "avg": 3.18,
-        "sample": 33
-      },
-      {
-        "key": "dragon_shield",
-        "name": "龙·执念圣盾",
-        "tier": "T0",
-        "avg": 3.26,
-        "sample": 34
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.44,
-        "sample": 62
-      }
-    ],
-    "菌菇术士弗洛格尔": [
-      {
-        "key": "murloc_end_of_turn",
-        "name": "鱼人·回合结束",
-        "tier": "T1",
-        "avg": 3.27,
-        "sample": 62
-      },
-      {
-        "key": "murloc_handbuff",
-        "name": "鱼人·手牌 buff",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
         "tier": "T2",
         "avg": 3.73,
-        "sample": 181
-      },
-      {
-        "key": "beast_lobster",
-        "name": "野兽·龙虾",
-        "tier": "T3",
-        "avg": 3.76,
-        "sample": 45
-      }
-    ],
-    "伊利丹·怒风": [
-      {
-        "key": "murloc_scam",
-        "name": "鱼人·下水道下毒",
-        "tier": "T0",
-        "avg": 2.4,
-        "sample": 43
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.02,
-        "sample": 126
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.17,
-        "sample": 91
-      }
-    ],
-    "德雷阿佳丝": [
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.03,
-        "sample": 246
-      },
-      {
-        "key": "aberration_deathrattle",
-        "name": "畸变怪·亡语",
-        "tier": "T2",
-        "avg": 3.27,
-        "sample": 215
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.37,
-        "sample": 80
-      }
-    ],
-    "刀锋女王凯瑞甘": [
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.19,
-        "sample": 39
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.94,
-        "sample": 32
-      },
-      {
-        "key": "demon_self_damage",
-        "name": "恶魔·自伤",
-        "tier": "T3",
-        "avg": 4,
-        "sample": 40
-      }
-    ],
-    "塔姆辛·罗姆": [
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 2.99,
-        "sample": 38
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.11,
-        "sample": 32
-      },
-      {
-        "key": "undead_eternal_knight",
-        "name": "亡灵·永恒骑士",
-        "tier": "T2",
-        "avg": 3.28,
-        "sample": 36
-      }
-    ],
-    "恩佐斯": [
-      {
-        "key": "undead_eternal_knight",
-        "name": "亡灵·永恒骑士",
-        "tier": "T2",
-        "avg": 3.3,
-        "sample": 54
-      },
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.31,
-        "sample": 36
-      },
-      {
-        "key": "beast_leviathan",
-        "name": "野兽·巨兽",
-        "tier": "T3",
-        "avg": 3.31,
-        "sample": 60
-      }
-    ],
-    "格雷布": [
-      {
-        "key": "aberration_discard",
-        "name": "畸变怪·弃牌爆发",
-        "tier": "T0",
-        "avg": 3.25,
-        "sample": 36
-      },
-      {
-        "key": "undead_apm",
-        "name": "亡灵·纺织工复生",
-        "tier": "T2",
-        "avg": 3.28,
-        "sample": 39
-      },
-      {
-        "key": "beast_leviathan",
-        "name": "野兽·巨兽",
-        "tier": "T3",
-        "avg": 3.5,
-        "sample": 69
-      }
-    ],
-    "亡语者布莱克松": [
-      {
-        "key": "demon_boost_shop",
-        "name": "恶魔·养酒馆",
-        "tier": "T1",
-        "avg": 2.92,
-        "sample": 104
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.08,
-        "sample": 124
-      },
-      {
-        "key": "quilboar_choose_one",
-        "name": "野猪人·抉择",
-        "tier": "T1",
-        "avg": 3.45,
-        "sample": 155
-      }
-    ],
-    "加拉克苏斯大王": [
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 2.78,
-        "sample": 39
-      },
-      {
-        "key": "demon_self_damage",
-        "name": "恶魔·自伤",
-        "tier": "T3",
-        "avg": 3.32,
-        "sample": 247
-      },
-      {
-        "key": "demon_boost_shop",
-        "name": "恶魔·养酒馆",
-        "tier": "T1",
-        "avg": 3.53,
-        "sample": 245
+        "sample": 117
       }
     ],
     "霍格船长": [
       {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.23,
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.08,
+        "sample": 124
+      }
+    ],
+    "吉恩，狼人国王": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.97,
+        "sample": 100
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.92,
+        "sample": 111
+      }
+    ],
+    "天空上尉库拉格": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.21,
+        "sample": 66
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.6,
+        "sample": 68
+      }
+    ],
+    "海盗帕奇斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.25,
+        "sample": 122
+      }
+    ],
+    "吞噬者穆坦努斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.04,
+        "sample": 80
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.47,
+        "sample": 96
+      }
+    ],
+    "希拉斯·暗月": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.13,
+        "sample": 96
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.44,
+        "sample": 102
+      }
+    ],
+    "凯瑞尔·罗姆": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.15,
+        "sample": 101
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.63,
+        "sample": 98
+      }
+    ],
+    "扣子": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.04,
+        "sample": 112
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.44,
+        "sample": 117
+      }
+    ],
+    "玛维·影歌": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.12,
+        "sample": 41
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.87,
+        "sample": 58
+      }
+    ],
+    "洛，在世传奇": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.28,
+        "sample": 88
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.55,
+        "sample": 99
+      }
+    ],
+    "德雷克塔尔": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.26,
+        "sample": 68
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.47,
+        "sample": 94
+      }
+    ],
+    "永恒者托奇": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.45,
+        "sample": 85
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.88,
+        "sample": 85
+      }
+    ],
+    "提克特斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.22,
+        "sample": 91
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.71,
+        "sample": 111
+      }
+    ],
+    "米罗克": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.01,
+        "sample": 111
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.8,
+        "sample": 114
+      }
+    ],
+    "钟表先生克劳沃斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.6,
+        "sample": 78
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.18,
+        "sample": 99
+      }
+    ],
+    "苔丝·格雷迈恩": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.66,
+        "sample": 78
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.15,
+        "sample": 90
+      }
+    ],
+    "挂机的阿凯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.13,
+        "sample": 104
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.98,
+        "sample": 113
+      }
+    ],
+    "费林大使": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.12,
+        "sample": 100
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.87,
+        "sample": 109
+      }
+    ],
+    "钩牙船长": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.44,
+        "sample": 91
+      },
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.47,
+        "sample": 64
+      }
+    ],
+    "森林之王塞纳留斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.03,
+        "sample": 93
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.08,
+        "sample": 93
+      }
+    ],
+    "伊利丹·怒风": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.21,
+        "sample": 74
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.59,
+        "sample": 69
+      }
+    ],
+    "伊特努丝": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.01,
+        "sample": 125
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.65,
+        "sample": 126
+      }
+    ],
+    "贸易亲王加里维克斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.76,
+        "sample": 82
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.74,
+        "sample": 75
+      }
+    ],
+    "希尔瓦娜斯·风行者": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.63,
+        "sample": 71
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.84,
+        "sample": 81
+      }
+    ],
+    "古夫·符文图腾": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.96,
+        "sample": 82
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.08,
+        "sample": 74
+      }
+    ],
+    "恐龙大师布莱恩": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.6,
+        "sample": 93
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.06,
+        "sample": 112
+      }
+    ],
+    "克苏恩": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.94,
+        "sample": 65
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.58,
+        "sample": 80
+      }
+    ],
+    "蛇眼": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.31,
+        "sample": 92
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.69,
+        "sample": 103
+      }
+    ],
+    "斯卡布斯·刀油": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.53,
+        "sample": 80
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.17,
+        "sample": 79
+      }
+    ],
+    "因葛，钢铁颂歌": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.19,
+        "sample": 73
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.58,
+        "sample": 88
+      }
+    ],
+    "风暴之王托里姆": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.12,
+        "sample": 91
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.33,
+        "sample": 100
+      }
+    ],
+    "基希克斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.94,
+        "sample": 36
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.35,
+        "sample": 49
+      }
+    ],
+    "摩洛克·福尔摩斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.22,
+        "sample": 75
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.53,
+        "sample": 79
+      }
+    ],
+    "瓦托格尔女王": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.51,
+        "sample": 66
+      },
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.83,
+        "sample": 54
+      }
+    ],
+    "堕落的乔治": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.94,
+        "sample": 64
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.67,
+        "sample": 99
+      }
+    ],
+    "艾德温·范克里夫": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.9,
+        "sample": 38
+      }
+    ],
+    "荷利戴医生": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.13,
+        "sample": 55
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.5,
+        "sample": 71
+      }
+    ],
+    "洛卡拉": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.31,
+        "sample": 55
+      },
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.56,
+        "sample": 41
+      }
+    ],
+    "时光扭曲者克罗米": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.2,
+        "sample": 52
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.74,
+        "sample": 76
+      }
+    ],
+    "伟大的阿卡扎曼扎拉克": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.47,
+        "sample": 54
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.47,
+        "sample": 89
+      }
+    ],
+    "德纳修斯大帝": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.11,
+        "sample": 97
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.94,
+        "sample": 110
+      }
+    ],
+    "阮大师": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.03,
+        "sample": 103
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.39,
+        "sample": 105
+      }
+    ],
+    "特莱斯塔斯，寄生之魂": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.05,
+        "sample": 112
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.97,
+        "sample": 110
+      }
+    ],
+    "雷诺·杰克逊": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.95,
+        "sample": 97
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.03,
+        "sample": 103
+      }
+    ],
+    "克隆大师泽里克": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.25,
+        "sample": 76
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.04,
+        "sample": 85
+      }
+    ],
+    "奥拉基尔": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.95,
+        "sample": 73
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.03,
+        "sample": 94
+      }
+    ],
+    "无限巨龙姆诺兹多": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.72,
+        "sample": 104
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.8,
+        "sample": 110
+      }
+    ],
+    "乐队经理精英牛头人酋长": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.08,
+        "sample": 72
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.75,
+        "sample": 94
+      }
+    ],
+    "预言者努波顿": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.01,
+        "sample": 73
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.02,
+        "sample": 68
+      }
+    ],
+    "萨鲁法尔大王": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.29,
+        "sample": 45
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.57,
+        "sample": 84
+      }
+    ],
+    "尤格-萨隆": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.12,
+        "sample": 86
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.75,
+        "sample": 100
+      }
+    ],
+    "玛里苟斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.16,
+        "sample": 55
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.95,
+        "sample": 77
+      }
+    ],
+    "舞者达瑞尔": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.15,
+        "sample": 87
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.9,
+        "sample": 86
+      }
+    ],
+    "沙德沃克": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.21,
+        "sample": 73
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.7,
+        "sample": 89
+      }
+    ],
+    "凯尔萨斯·逐日者": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.14,
+        "sample": 74
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.52,
+        "sample": 74
+      }
+    ],
+    "芬利·莫格顿爵士": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.02,
+        "sample": 101
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.37,
+        "sample": 111
+      }
+    ],
+    "帕奇维克": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.28,
+        "sample": 108
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.51,
+        "sample": 107
+      }
+    ],
+    "梦魇之王萨维斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.07,
+        "sample": 112
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.74,
+        "sample": 120
+      }
+    ],
+    "阿兰娜·逐星": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.13,
+        "sample": 52
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4,
+        "sample": 62
+      }
+    ],
+    "厄祖玛特": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3,
+        "sample": 35
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.4,
+        "sample": 30
+      }
+    ],
+    "沃金": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.19,
+        "sample": 56
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.41,
+        "sample": 77
+      }
+    ],
+    "摇滚教父沃恩": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.31,
+        "sample": 80
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.8,
+        "sample": 95
+      }
+    ],
+    "林地守护者欧穆": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.98,
+        "sample": 74
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.09,
+        "sample": 81
+      }
+    ],
+    "强化机器人": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.51,
+        "sample": 95
+      },
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.61,
+        "sample": 58
+      }
+    ],
+    "至尊盗王拉法姆": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.65,
+        "sample": 36
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.14,
+        "sample": 46
+      }
+    ],
+    "大主教奥萨尔": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.22,
+        "sample": 68
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.38,
+        "sample": 77
+      }
+    ],
+    "馆长": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.3,
+        "sample": 41
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.14,
+        "sample": 60
+      }
+    ],
+    "比格沃斯先生": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.32,
+        "sample": 65
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.86,
+        "sample": 81
+      }
+    ],
+    "鼠王": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.68,
+        "sample": 66
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.79,
+        "sample": 82
+      }
+    ],
+    "伊莉斯·逐星": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.17,
+        "sample": 64
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.84,
+        "sample": 62
+      }
+    ],
+    "库尔特鲁斯·陨烬": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.1,
         "sample": 43
       },
       {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.83,
+        "sample": 44
+      }
+    ],
+    "巴罗夫领主": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.47,
+        "sample": 56
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.92,
+        "sample": 55
+      }
+    ],
+    "亚煞极": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.3,
+        "sample": 70
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.97,
+        "sample": 89
+      }
+    ],
+    "瓦尔登·晨拥": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.95,
+        "sample": 65
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.68,
+        "sample": 77
+      }
+    ],
+    "拉卡尼休": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.27,
+        "sample": 65
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.06,
+        "sample": 72
+      }
+    ],
+    "迦拉克隆": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.27,
+        "sample": 107
+      },
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.57,
+        "sample": 92
+      }
+    ],
+    "厨师曲奇": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.39,
+        "sample": 62
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.03,
+        "sample": 77
+      }
+    ],
+    "塔维什·雷矛": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.08,
+        "sample": 73
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.17,
+        "sample": 85
+      }
+    ],
+    "巫妖王": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.44,
+        "sample": 64
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.79,
+        "sample": 81
+      }
+    ],
+    "尤朵拉船长": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.09,
+        "sample": 90
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.71,
+        "sample": 98
+      }
+    ],
+    "了不起的杰弗里斯": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.23,
+        "sample": 42
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.88,
+        "sample": 57
+      }
+    ],
+    "泰瑟兰·血望者": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.1,
+        "sample": 61
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.39,
+        "sample": 66
+      }
+    ],
+    "塔隆·血魔": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.66,
+        "sample": 33
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.7,
+        "sample": 52
+      }
+    ],
+    "劫匪之王托瓦格尔": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.5,
+        "sample": 37
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.7,
+        "sample": 44
+      }
+    ],
+    "泽瑞拉": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.42,
+        "sample": 61
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 4.05,
+        "sample": 62
+      }
+    ],
+    "布鲁坎": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.23,
+        "sample": 47
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.68,
+        "sample": 70
+      }
+    ],
+    "诺兹多姆": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 2.93,
+        "sample": 50
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.99,
+        "sample": 69
+      }
+    ],
+    "范达尔·雷矛": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.34,
+        "sample": 64
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.5,
+        "sample": 93
+      }
+    ],
+    "詹迪斯·巴罗夫": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
+        "tier": "T0",
+        "avg": 3.34,
+        "sample": 34
+      },
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.58,
+        "sample": 44
+      }
+    ],
+    "穆克拉": [
+      {
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
         "tier": "T0",
         "avg": 3.26,
         "sample": 38
       },
       {
-        "key": "pirate_discover",
-        "name": "海盗·发现",
-        "tier": "T1",
-        "avg": 3.33,
-        "sample": 234
-      }
-    ],
-    "齐恩瓦拉": [
-      {
-        "key": "elemental_tempest",
-        "name": "元素·风暴",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
         "tier": "T2",
-        "avg": 3.39,
-        "sample": 168
-      },
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.57,
-        "sample": 35
-      },
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.58,
-        "sample": 232
-      }
-    ],
-    "海盗帕奇斯": [
-      {
-        "key": "neutral_tea_set",
-        "name": "全种族·神明喝茶",
-        "tier": "T0",
-        "avg": 3.38,
-        "sample": 32
-      },
-      {
-        "key": "elemental_azerite",
-        "name": "元素·艾泽里特倒转",
-        "tier": "T1",
-        "avg": 3.43,
+        "avg": 3.52,
         "sample": 43
-      },
-      {
-        "key": "pirate_discover",
-        "name": "海盗·发现",
-        "tier": "T1",
-        "avg": 3.48,
-        "sample": 244
       }
     ],
-    "吉姆·雷诺": [
+    "死亡之翼": [
       {
-        "key": "mech_apm",
-        "name": "机械·APM",
+        "key": "pirate_bounty",
+        "name": "海盗·悬赏",
         "tier": "T0",
-        "avg": 3.48,
-        "sample": 124
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.56,
-        "sample": 162
-      },
-      {
-        "key": "mech_glambot",
-        "name": "机械·魅力机器人",
-        "tier": "T3",
-        "avg": 4.06,
-        "sample": 39
-      }
-    ],
-    "米尔菲丝·法力风暴": [
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.07,
-        "sample": 242
-      },
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 3.15,
-        "sample": 205
-      },
-      {
-        "key": "mech_glambot",
-        "name": "机械·魅力机器人",
-        "tier": "T3",
-        "avg": 3.97,
-        "sample": 99
-      }
-    ],
-    "阿塔尼斯": [
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 2.89,
-        "sample": 103
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.23,
-        "sample": 146
-      },
-      {
-        "key": "beast_lobster",
-        "name": "野兽·龙虾",
-        "tier": "T3",
-        "avg": 3.66,
-        "sample": 36
-      }
-    ],
-    "伊妮·积雷": [
-      {
-        "key": "mech_apm",
-        "name": "机械·APM",
-        "tier": "T0",
-        "avg": 2.93,
-        "sample": 197
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.34,
-        "sample": 237
-      },
-      {
-        "key": "beast_lobster",
-        "name": "野兽·龙虾",
-        "tier": "T3",
-        "avg": 3.72,
-        "sample": 63
-      }
-    ],
-    "奥妮克希亚": [
-      {
-        "key": "undead_apm",
-        "name": "亡灵·纺织工复生",
-        "tier": "T2",
-        "avg": 3,
-        "sample": 33
-      },
-      {
-        "key": "mech_volumizer",
-        "name": "机械·扩音机",
-        "tier": "T1",
-        "avg": 3.06,
+        "avg": 3.44,
         "sample": 43
-      },
-      {
-        "key": "undead_butcher",
-        "name": "亡灵·屠夫",
-        "tier": "T2",
-        "avg": 3.24,
-        "sample": 175
-      }
-    ],
-    "巫妖巴兹亚尔": [
-      {
-        "key": "demon_boost_shop",
-        "name": "恶魔·养酒馆",
-        "tier": "T1",
-        "avg": 3.62,
-        "sample": 167
-      },
-      {
-        "key": "beast_lobster",
-        "name": "野兽·龙虾",
-        "tier": "T3",
-        "avg": 3.73,
-        "sample": 63
       },
       {
         "key": "demon_self_damage",
         "name": "恶魔·自伤",
-        "tier": "T3",
-        "avg": 3.84,
-        "sample": 234
+        "tier": "T2",
+        "avg": 4.08,
+        "sample": 53
       }
     ],
-    "典狱长": [
+    "巫妖巴兹亚尔": [
       {
-        "key": "undead_apm",
-        "name": "亡灵·纺织工复生",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.75,
+        "sample": 115
+      }
+    ],
+    "疯狂金字塔": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.99,
+        "sample": 46
+      }
+    ],
+    "辛达苟萨": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.95,
+        "sample": 48
+      }
+    ],
+    "加拉克苏斯大王": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.47,
+        "sample": 127
+      }
+    ],
+    "米尔豪斯·法力风暴": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
+        "tier": "T2",
+        "avg": 3.32,
+        "sample": 33
+      }
+    ],
+    "塔姆辛·罗姆": [
+      {
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
         "tier": "T2",
         "avg": 3.42,
-        "sample": 131
-      },
-      {
-        "key": "undead_butcher",
-        "name": "亡灵·屠夫",
-        "tier": "T2",
-        "avg": 3.52,
-        "sample": 243
-      },
-      {
-        "key": "undead_eternal_knight",
-        "name": "亡灵·永恒骑士",
-        "tier": "T2",
-        "avg": 3.55,
-        "sample": 221
+        "sample": 30
       }
     ],
-    "普崔塞德教授": [
+    "炎魔之王拉格纳罗斯": [
       {
-        "key": "undead_apm",
-        "name": "亡灵·纺织工复生",
+        "key": "demon_self_damage",
+        "name": "恶魔·自伤",
         "tier": "T2",
-        "avg": 3.74,
-        "sample": 61
-      },
-      {
-        "key": "undead_eternal_knight",
-        "name": "亡灵·永恒骑士",
-        "tier": "T2",
-        "avg": 3.89,
-        "sample": 135
-      },
-      {
-        "key": "undead_butcher",
-        "name": "亡灵·屠夫",
-        "tier": "T2",
-        "avg": 3.97,
-        "sample": 192
+        "avg": 3.95,
+        "sample": 32
       }
     ]
   },
-  "trinkets": [
-    {
-      "name": "永恒肖像",
-      "avg": 3.15,
-      "pickrate": 23.2,
-      "sample": 1443
-    },
-    {
-      "name": "永恒肖像",
-      "avg": 3.17,
-      "pickrate": 28.2,
-      "sample": 1904
-    },
-    {
-      "name": "尖利肖像",
-      "avg": 3.19,
-      "pickrate": 42.6,
-      "sample": 5377
-    },
-    {
-      "name": "腐泥肖像",
-      "avg": 3.2,
-      "pickrate": 62.7,
-      "sample": 4956
-    },
-    {
-      "name": "加重护手",
-      "avg": 3.31,
-      "pickrate": 22.7,
-      "sample": 9647
-    },
-    {
-      "name": "黄金重槌",
-      "avg": 3.35,
-      "pickrate": 17.3,
-      "sample": 3636
-    },
-    {
-      "name": "精灵龙鳞",
-      "avg": 3.38,
-      "pickrate": 24.5,
-      "sample": 2999
-    },
-    {
-      "name": "黑客鱼人肖像",
-      "avg": 3.38,
-      "pickrate": 39.4,
-      "sample": 2119
-    }
-  ]
+  "trinkets": []
 };
