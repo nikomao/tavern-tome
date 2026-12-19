@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-18T21:39:59.576Z",
+  "updated": "2026-12-19T04:11:14.961Z",
   "total": 18,
   "items": [
     {
       "source": "Blizzard Entertainment",
       "title": "37.2.2 Patch Notes - Blizzard Entertainment",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiN3hPWjNHRkRTQUpaYWh4M2JoQ2N0SWJzQUdUcUlOemFJc1dWRFNGQ3BTc2lJaktUZnJ3MUpSV1VCM2RCMG9RQ0ZOVGEwTWtkQ0MxeExqY092QzA0R29wMlFrVlRmVmZJTWlVZFlidHJoS3dfYldENg?oc=5",
-      "ts": 1796924787000,
+      "ts": 1796889600000,
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "37.2.2版本更新公告 - 网易暴雪",
-      "titleZhtw": "37.2.2版本更新說明 - 网易暴雪"
+      "titleZh": "37.2.2 版本更新公告 - 暴雪官方",
+      "titleZhtw": "37.2.2 版本更新說明 - 暴雪官方"
     },
     {
       "source": "新浪网",
@@ -34,6 +34,17 @@
       "tagZhtw": "社群熱議",
       "titleZh": "#炉石传说黑暗帝国的统治# 12月2日战棋S15赛季首日英雄大数据+流派大数据 - 新浪网",
       "titleZhtw": "#爐石戰記黑暗帝国的统治# 12月2日戰棋S15赛季首日英雄大數據+流派大數據 - 新浪网"
+    },
+    {
+      "source": "手机新浪网",
+      "title": "#炉石传说黑暗帝国的统治# 37.2补丁商城内容 -新的巨型异画返场 -新的迎新合集 -酒馆战棋通行证，和新的狂野合集 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91OXFDS1NTd1VFMGgzeUJHMXgwZm9Fd2NMVWJTN1otakYwVFBJaUVvSUNyaktMWFpBQU9mQS1kYkJWSHdXOGxLYkdVNnNWT0VBVmI2TEcwam5mMXpObG9qRVRNSQ?oc=5",
+      "ts": 1796198400000,
+      "kind": "patch",
+      "tagZh": "官方补丁",
+      "tagZhtw": "官方更新檔",
+      "titleZh": "#炉石传说黑暗帝国的统治# 37.2补丁商城内容 -新的巨型异画返场 -新的迎新合集 -酒馆战棋通行证，和新的狂野合集 - 手机新浪网",
+      "titleZhtw": "#爐石戰記黑暗帝国的统治# 37.2更新檔商城内容 -新的巨型异画返场 -新的迎新合集 -英雄戰場通行证，和新的狂野合集 - 手機新浪网"
     },
     {
       "source": "手机新浪网",
@@ -98,8 +109,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、新活动等！- 暴雪官方",
-      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、新活動等！- 暴雪官方"
+      "titleZh": "Patch 37.2 Is Now Live: 酒馆战棋 Season 15, New Event, and More! - 暴雪官方",
+      "titleZhtw": "Patch 37.2 Is Now Live: 英雄戰場 Season 15, New Event, and More! - 暴雪官方"
     },
     {
       "source": "手机新浪网",
@@ -131,8 +142,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战地版本更新公告，活动和更新将于12月1日上线 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰地版本更新說明，活動和更新将于12月1日上線 - Massively Overpowered"
+      "titleZh": "炉石传说 posts 版本更新公告 for its next 酒馆战棋 season, events, and updates arriving December 1 - Massively Overpowered",
+      "titleZhtw": "爐石戰記 posts 版本更新說明 for its next 英雄戰場 season, events, and updates arriving December 1 - Massively Overpowered"
     },
     {
       "source": "新浪网",
@@ -188,17 +199,6 @@
       "tagZhtw": "官方更新檔",
       "titleZh": "抢先预览补丁 37.2：战场第 15 赛季、2v2 酒馆乱斗等 —《炉石传说》- 网易暴雪新闻",
       "titleZhtw": "抢先預覽更新檔 37.2：戰场第 15 赛季、2v2 旅店乱斗等 —《爐石戰記》- 网易暴雪新闻"
-    },
-    {
-      "source": "Blizzard Entertainment",
-      "title": "An Early Look at Patch 37.2: Battlegrounds Season 15, 2v2 Tavern Brawl, and More - Blizzard Entertainment",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLWJKYzFIOS1wR2lCZ0VkNjJ3eHZhRzZYdGdrU2xtSUVZdUUxNGJvXy1yS01yZEp2dHZTRGViOG0waXJSbmNlczdKVE9FZndqcmVqTGdFbmVZSHN0ZEtDV1VRNGxvY3pqMUUtMDhGWnljQVE0TDJFZGd6ZnJYci14em9rTWI5aTl3SkVwS1NKMHE3dFZ5eTBVY3psbEFDTHJGT2pQV3NRV0phMVVVR1VDZExjNUdaV2ZjU2RodVJ6TUxRYzYtTzNtNg?oc=5",
-      "ts": 1795420800000,
-      "kind": "patch",
-      "tagZh": "官方补丁",
-      "tagZhtw": "官方更新檔",
-      "titleZh": "抢先预览补丁 37.2：竞技场第 15 赛季、2v2 酒馆乱斗等 - 暴雪官方",
-      "titleZhtw": "抢先預覽更新檔 37.2：竞技场第 15 赛季、2v2 旅店乱斗等 - 暴雪官方"
     }
   ]
 }
