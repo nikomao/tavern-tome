@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:07:44.816Z",
+  "updated": "2026-12-22T13:36:56.551Z",
   "total": 18,
   "items": [
     {
@@ -102,6 +102,17 @@
       "titleZhtw": "炉石-geyuan6 - 新浪网"
     },
     {
+      "source": "Blizzard News",
+      "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! — Hearthstone - Blizzard News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOTRkaVlqNFRuaGVxY0I5bWJMRTBTaU9pZDdYNGlLaFV3YWlrSVA5LXVrZFNJeUZsT09tOXBBQmVwYkhaeUdyTnBRYjRKbml1ZnB3RDVDS3RPVzRFT1ZlN0t2eTFCcVJyQzBIcHJJS2dsZk1aT3A0N05yblBOSktiZjJlRGZTSWhpVE5xZjM5NjRiTDJWRk5fbm9kZ3oxd0o5UHFZSXl1LW9lVXVSUVctczZ3SU8?oc=5",
+      "ts": 1796112000000,
+      "kind": "patch",
+      "tagZh": "官方补丁",
+      "tagZhtw": "官方更新檔",
+      "titleZh": "37.2 补丁现已上线：竞技场第 15 赛季、全新活动等更多内容！— 《炉石传说》 - 网易暴雪新闻",
+      "titleZhtw": "37.2 更新檔現已上線：竞技场第 15 赛季、全新活動等更多内容！— 《爐石戰記》 - 网易暴雪新闻"
+    },
+    {
       "source": "Blizzard Entertainment",
       "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! - Blizzard Entertainment",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGM5ZFl6X2tVemRVX2NhRUtra2JfYlZxTVZOR19FRTgwTnpfYi12NG9lWGRVYzhGZVh0aFNienJ3NnNlUTRJTVJ0eVI5d09uZ3VpQndJQnluVlljMDVsTDRYTHRLS19PQVlkZ0pIRzBTVjRERnh4Y3RYeHM2ekZnVVNoTDZneERZUC1CQXY3blZIWVRtX3Z5eFczTzQ3YlNXQXRreVBrTXJWM2lrNHFMRURDMnJGTzU4?oc=5",
@@ -142,8 +153,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战棋版本更新公告，以及将于12月1日上线的新活动和更新内容 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰棋版本更新說明，以及将于12月1日上線的新活動和更新内容 - Massively Overpowered"
+      "titleZh": "《炉石传说》发布下一赛季的战地版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
+      "titleZhtw": "《爐石戰記》發布下一赛季的戰地版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
     },
     {
       "source": "新浪网",
@@ -188,17 +199,6 @@
       "tagZhtw": "官方更新檔",
       "titleZh": "抢先预览补丁 37.2：竞技场第 15 赛季、2v2 酒馆乱斗等 - 魔兽炉石",
       "titleZhtw": "抢先預覽更新檔 37.2：竞技场第 15 赛季、2v2 旅店乱斗等 - 魔兽炉石"
-    },
-    {
-      "source": "Blizzard News",
-      "title": "An Early Look at Patch 37.2: Battlegrounds Season 15, 2v2 Tavern Brawl, and More — Hearthstone - Blizzard News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX3lhSlZNTmZXN21heWNVOFFSUjJXM3RQNklWWmNwZWRodU9TWmZXUGFtNG1jck5qekwtdnVmRjdkTVdHR3FZZVQzRzRXRjhrWUxUT3BaZ3dvS3o0UXBPa1JkT21SZ1JnTlJaRVBVUi12TXpDdUxHbkM2R2JKQjN6VGdadzdpTUFkUklvM096NzVYVkR2eFE5RHV1WUctakd5MFNYWTJqT2dIdHhNX0p2d2F3eEd1SmFkSjc0WmRGZmQ0UnEz?oc=5",
-      "ts": 1795456500000,
-      "kind": "patch",
-      "tagZh": "官方补丁",
-      "tagZhtw": "官方更新檔",
-      "titleZh": "抢先预览补丁 37.2：战场第 15 赛季、2v2 酒馆乱斗等 —《炉石传说》- 网易暴雪新闻",
-      "titleZhtw": "抢先預覽更新檔 37.2：戰场第 15 赛季、2v2 旅店乱斗等 —《爐石戰記》- 网易暴雪新闻"
     }
   ]
 }
