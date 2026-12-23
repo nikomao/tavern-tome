@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:01:51.212Z",
+  "updated": "2026-12-23T13:14:06.012Z",
   "total": 18,
   "items": [
     {
@@ -10,8 +10,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "37.2.2版本更新公告 - 网易暴雪",
-      "titleZhtw": "37.2.2版本更新說明 - 网易暴雪"
+      "titleZh": "37.2.2 版本更新公告 - 暴雪官方",
+      "titleZhtw": "37.2.2 版本更新說明 - 暴雪官方"
     },
     {
       "source": "新浪网",
@@ -102,6 +102,17 @@
       "titleZhtw": "炉石-geyuan6 - 新浪网"
     },
     {
+      "source": "Blizzard Entertainment",
+      "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! - Blizzard Entertainment",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGM5ZFl6X2tVemRVX2NhRUtra2JfYlZxTVZOR19FRTgwTnpfYi12NG9lWGRVYzhGZVh0aFNienJ3NnNlUTRJTVJ0eVI5d09uZ3VpQndJQnluVlljMDVsTDRYTHRLS19PQVlkZ0pIRzBTVjRERnh4Y3RYeHM2ekZnVVNoTDZneERZUC1CQXY3blZIWVRtX3Z5eFczTzQ3YlNXQXRreVBrTXJWM2lrNHFMRURDMnJGTzU4?oc=5",
+      "ts": 1796112000000,
+      "kind": "patch",
+      "tagZh": "官方补丁",
+      "tagZhtw": "官方更新檔",
+      "titleZh": "Patch 37.2 Is Now Live: 酒馆战棋 Season 15, New Event, and More! - 暴雪官方",
+      "titleZhtw": "Patch 37.2 Is Now Live: 英雄戰場 Season 15, New Event, and More! - 暴雪官方"
+    },
+    {
       "source": "Blizzard News",
       "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! — Hearthstone - Blizzard News",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOTRkaVlqNFRuaGVxY0I5bWJMRTBTaU9pZDdYNGlLaFV3YWlrSVA5LXVrZFNJeUZsT09tOXBBQmVwYkhaeUdyTnBRYjRKbml1ZnB3RDVDS3RPVzRFT1ZlN0t2eTFCcVJyQzBIcHJJS2dsZk1aT3A0N05yblBOSktiZjJlRGZTSWhpVE5xZjM5NjRiTDJWRk5fbm9kZ3oxd0o5UHFZSXl1LW9lVXVSUVctczZ3SU8?oc=5",
@@ -111,17 +122,6 @@
       "tagZhtw": "官方更新檔",
       "titleZh": "37.2 补丁现已上线：竞技场第 15 赛季、新活动等！— 《炉石传说》 - 网易暴雪新闻",
       "titleZhtw": "37.2 更新檔現已上線：竞技场第 15 赛季、新活動等！— 《爐石戰記》 - 网易暴雪新闻"
-    },
-    {
-      "source": "Blizzard Entertainment",
-      "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15, New Event, and More! - Blizzard Entertainment",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGM5ZFl6X2tVemRVX2NhRUtra2JfYlZxTVZOR19FRTgwTnpfYi12NG9lWGRVYzhGZVh0aFNienJ3NnNlUTRJTVJ0eVI5d09uZ3VpQndJQnluVlljMDVsTDRYTHRLS19PQVlkZ0pIRzBTVjRERnh4Y3RYeHM2ekZnVVNoTDZneERZUC1CQXY3blZIWVRtX3Z5eFczTzQ3YlNXQXRreVBrTXJWM2lrNHFMRURDMnJGTzU4?oc=5",
-      "ts": 1796112000000,
-      "kind": "patch",
-      "tagZh": "官方补丁",
-      "tagZhtw": "官方更新檔",
-      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、全新活动等！- 暴雪官方",
-      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、全新活動等！- 暴雪官方"
     },
     {
       "source": "手机新浪网",
@@ -153,8 +153,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战棋版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰棋版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
+      "titleZh": "炉石传说 posts 版本更新公告 for its next 酒馆战棋 season, events, and updates arriving December 1 - Massively Overpowered",
+      "titleZhtw": "爐石戰記 posts 版本更新說明 for its next 英雄戰場 season, events, and updates arriving December 1 - Massively Overpowered"
     },
     {
       "source": "新浪网",
