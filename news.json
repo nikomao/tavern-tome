@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:56:06.614Z",
+  "updated": "2026-12-28T05:04:41.202Z",
   "total": 18,
   "items": [
     {
@@ -12,6 +12,17 @@
       "tagZhtw": "官方更新檔",
       "titleZh": "37.0.2版本更新公告 - 网易暴雪",
       "titleZhtw": "37.0.2版本更新說明 - 网易暴雪"
+    },
+    {
+      "source": "Blizzard Entertainment",
+      "title": "36.4.2 Patch Notes - Blizzard Entertainment",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHbG9kMWxYTmlhVTQwMnFCWUJVUHdsZVRFbEhqTXpUa1lrN3VXd1dGYndMRmRZRGdFZUE4V1FhRHIxTzRkcVVmVy1KRjdjVE1TcEUyTW1KaGVOMHczbGZ2WmhGbTZXMzRVbWhwS0xiQTdoZ1AtcnJWcw?oc=5",
+      "ts": 1797862663000,
+      "kind": "patch",
+      "tagZh": "官方补丁",
+      "tagZhtw": "官方更新檔",
+      "titleZh": "36.4.2 版本更新公告 - 网易暴雪",
+      "titleZhtw": "36.4.2 版本更新說明 - 网易暴雪"
     },
     {
       "source": "手机新浪网",
@@ -175,8 +186,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战棋版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰棋版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
+      "titleZh": "《炉石传说》发布下一赛季的战地版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
+      "titleZhtw": "《爐石戰記》發布下一赛季的戰地版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
     },
     {
       "source": "Gamereactor UK",
@@ -186,19 +197,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》37.2补丁将于12月1日上线，伴随酒馆战棋第15赛季“扭曲帝国”一同登场 - Gamereactor UK",
-      "titleZhtw": "《爐石戰記》37.2更新檔将于12月1日上線，伴随英雄戰場第15赛季“扭曲帝国”一同登场 - Gamereactor UK"
-    },
-    {
-      "source": "新浪网",
-      "title": "坚韧减伤使命奖励，扭曲帝国酒馆战棋第15 季玩法解析|炉石传说|酒馆战棋|扭曲帝国 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3M2haQUUtZlZBR19yVkpKLUR6TGo1MWNDSy0tVEdLOXpXbERITzAwMTZWU3ZCTmt6ZURYR1Q1VjgzcmRzUkdFNXRzMTFzMjFxaTdQTGdPT1F5X3l0ZWlhWEhTRQ?oc=5",
-      "ts": 1795507200000,
-      "kind": "discussion",
-      "tagZh": "社区热议",
-      "tagZhtw": "社群熱議",
-      "titleZh": "坚韧减伤使命奖励，扭曲帝国酒馆战棋第15 季玩法解析|炉石传说|酒馆战棋|扭曲帝国 - 新浪网",
-      "titleZhtw": "坚韧减伤使命奖励，扭曲帝国英雄戰場第15 季玩法解析|爐石戰記|英雄戰場|扭曲帝国 - 新浪网"
+      "titleZh": "《炉石传说》37.2补丁将于12月1日上线，伴随而来的是酒馆战旗第15赛季“扭曲帝国” - Gamereactor UK",
+      "titleZhtw": "《爐石戰記》37.2更新檔将于12月1日上線，伴随而来的是旅店戰旗第15赛季“扭曲帝国” - Gamereactor UK"
     }
   ]
 }
