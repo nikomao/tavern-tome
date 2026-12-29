@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:44:59.884Z",
+  "updated": "2026-12-29T01:32:30.809Z",
   "total": 18,
   "items": [
     {
@@ -10,8 +10,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "37.0.2版本更新公告 - 网易暴雪",
-      "titleZhtw": "37.0.2版本更新說明 - 网易暴雪"
+      "titleZh": "37.0.2 版本更新公告 - 暴雪官方",
+      "titleZhtw": "37.0.2 版本更新說明 - 暴雪官方"
     },
     {
       "source": "Blizzard Entertainment",
@@ -21,8 +21,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "36.4.2 版本更新公告 - 网易暴雪",
-      "titleZhtw": "36.4.2 版本更新說明 - 网易暴雪"
+      "titleZh": "36.4.2 版本更新公告 - 暴雪官方",
+      "titleZhtw": "36.4.2 版本更新說明 - 暴雪官方"
     },
     {
       "source": "手机新浪网",
@@ -43,8 +43,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "37.2.2版本更新公告 - 网易暴雪",
-      "titleZhtw": "37.2.2版本更新說明 - 网易暴雪"
+      "titleZh": "37.2.2 版本更新公告 - 暴雪官方",
+      "titleZhtw": "37.2.2 版本更新說明 - 暴雪官方"
     },
     {
       "source": "新浪网",
@@ -153,8 +153,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "补丁 37.2 现已上线：竞技场第 15 赛季、新活动等！- 暴雪官方",
-      "titleZhtw": "更新檔 37.2 現已上線：竞技场第 15 赛季、新活動等！- 暴雪官方"
+      "titleZh": "Patch 37.2 Is Now Live: 酒馆战棋 Season 15, New Event, and More! - 暴雪官方",
+      "titleZhtw": "Patch 37.2 Is Now Live: 英雄戰場 Season 15, New Event, and More! - 暴雪官方"
     },
     {
       "source": "Blizzard News",
@@ -186,8 +186,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战地版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰地版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
+      "titleZh": "炉石传说 posts 版本更新公告 for its next 酒馆战棋 season, events, and updates arriving December 1 - Massively Overpowered",
+      "titleZhtw": "爐石戰記 posts 版本更新說明 for its next 英雄戰場 season, events, and updates arriving December 1 - Massively Overpowered"
     },
     {
       "source": "Gamereactor UK",
@@ -197,8 +197,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》37.2补丁将于12月1日上线，伴随酒馆战棋第15赛季“扭曲帝国”一同登场 - Gamereactor UK",
-      "titleZhtw": "《爐石戰記》37.2更新檔将于12月1日上線，伴随英雄戰場第15赛季“扭曲帝国”一同登场 - Gamereactor UK"
+      "titleZh": "炉石传说 Patch 37.2 arrives 1 December with 酒馆战棋 Season 15 Warped Empire - Gamereactor UK",
+      "titleZhtw": "爐石戰記 Patch 37.2 arrives 1 December with 英雄戰場 Season 15 Warped Empire - Gamereactor UK"
     }
   ]
 }
