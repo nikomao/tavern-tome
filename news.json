@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:37:48.532Z",
+  "updated": "2027-01-01T23:18:57.498Z",
   "total": 18,
   "items": [
     {
@@ -21,8 +21,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "36.4.2版本更新公告 - 网易暴雪",
-      "titleZhtw": "36.4.2版本更新說明 - 网易暴雪"
+      "titleZh": "36.4.2 版本更新公告 - 网易暴雪",
+      "titleZhtw": "36.4.2 版本更新說明 - 网易暴雪"
     },
     {
       "source": "手机新浪网",
@@ -197,8 +197,8 @@
       "kind": "patch",
       "tagZh": "官方补丁",
       "tagZhtw": "官方更新檔",
-      "titleZh": "《炉石传说》发布下一赛季的战棋版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
-      "titleZhtw": "《爐石戰記》發布下一赛季的戰棋版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
+      "titleZh": "《炉石传说》发布下一赛季的战地版本更新公告，以及将于12月1日推出的活动和更新 - Massively Overpowered",
+      "titleZhtw": "《爐石戰記》發布下一赛季的戰地版本更新說明，以及将于12月1日推出的活動和更新 - Massively Overpowered"
     }
   ]
 }
